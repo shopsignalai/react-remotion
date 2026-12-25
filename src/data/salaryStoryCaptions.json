@@ -1,0 +1,607 @@
+[
+  {
+    "word": "₹5,000",
+    "start": 0.11,
+    "end": 0.542
+  },
+  {
+    "word": "salary",
+    "start": 0.542,
+    "end": 0.974
+  },
+  {
+    "word": "bachane",
+    "start": 0.974,
+    "end": 1.479
+  },
+  {
+    "word": "ke",
+    "start": 1.479,
+    "end": 1.623
+  },
+  {
+    "word": "chakkar",
+    "start": 1.623,
+    "end": 2.127
+  },
+  {
+    "word": "mein",
+    "start": 2.127,
+    "end": 2.415
+  },
+  {
+    "word": "ek",
+    "start": 2.415,
+    "end": 2.559
+  },
+  {
+    "word": "showroom",
+    "start": 2.559,
+    "end": 3.136
+  },
+  {
+    "word": "owner",
+    "start": 3.136,
+    "end": 3.496
+  },
+  {
+    "word": "ne",
+    "start": 3.496,
+    "end": 3.64
+  },
+  {
+    "word": "₹50,000",
+    "start": 3.85,
+    "end": 4.507
+  },
+  {
+    "word": "ka",
+    "start": 4.507,
+    "end": 4.695
+  },
+  {
+    "word": "nuksaan",
+    "start": 4.695,
+    "end": 5.353
+  },
+  {
+    "word": "kar",
+    "start": 5.353,
+    "end": 5.634
+  },
+  {
+    "word": "liya!",
+    "start": 5.634,
+    "end": 6.01
+  },
+  {
+    "word": "Purana",
+    "start": 6.5,
+    "end": 6.868
+  },
+  {
+    "word": "experienced",
+    "start": 6.868,
+    "end": 7.543
+  },
+  {
+    "word": "ladka",
+    "start": 7.543,
+    "end": 7.85
+  },
+  {
+    "word": "hata",
+    "start": 7.85,
+    "end": 8.096
+  },
+  {
+    "word": "kar",
+    "start": 8.096,
+    "end": 8.28
+  },
+  {
+    "word": "₹10,000",
+    "start": 8.56,
+    "end": 9.087
+  },
+  {
+    "word": "wala",
+    "start": 9.087,
+    "end": 9.387
+  },
+  {
+    "word": "naya",
+    "start": 9.387,
+    "end": 9.688
+  },
+  {
+    "word": "rakh",
+    "start": 9.688,
+    "end": 9.989
+  },
+  {
+    "word": "liya.",
+    "start": 9.989,
+    "end": 10.29
+  },
+  {
+    "word": "Naya",
+    "start": 10.75,
+    "end": 11.013
+  },
+  {
+    "word": "ladka",
+    "start": 11.013,
+    "end": 11.342
+  },
+  {
+    "word": "roz",
+    "start": 11.342,
+    "end": 11.539
+  },
+  {
+    "word": "grahak",
+    "start": 11.539,
+    "end": 11.934
+  },
+  {
+    "word": "ko",
+    "start": 11.934,
+    "end": 12.065
+  },
+  {
+    "word": "sahi",
+    "start": 12.065,
+    "end": 12.328
+  },
+  {
+    "word": "jawab",
+    "start": 12.328,
+    "end": 12.657
+  },
+  {
+    "word": "nahi",
+    "start": 12.657,
+    "end": 12.92
+  },
+  {
+    "word": "de",
+    "start": 12.92,
+    "end": 13.051
+  },
+  {
+    "word": "paaya.",
+    "start": 13.051,
+    "end": 13.38
+  },
+  {
+    "word": "Kabhi",
+    "start": 13.75,
+    "end": 14.043
+  },
+  {
+    "word": "zyada",
+    "start": 14.043,
+    "end": 14.335
+  },
+  {
+    "word": "bol",
+    "start": 14.335,
+    "end": 14.511
+  },
+  {
+    "word": "gaya,",
+    "start": 14.511,
+    "end": 14.803
+  },
+  {
+    "word": "kabhi",
+    "start": 14.803,
+    "end": 15.096
+  },
+  {
+    "word": "doubt",
+    "start": 15.096,
+    "end": 15.388
+  },
+  {
+    "word": "miss",
+    "start": 15.388,
+    "end": 15.622
+  },
+  {
+    "word": "kar",
+    "start": 15.622,
+    "end": 15.798
+  },
+  {
+    "word": "diya,",
+    "start": 15.798,
+    "end": 16.09
+  },
+  {
+    "word": "aur",
+    "start": 16.41,
+    "end": 16.604
+  },
+  {
+    "word": "3",
+    "start": 16.604,
+    "end": 16.734
+  },
+  {
+    "word": "mahine",
+    "start": 16.734,
+    "end": 17.122
+  },
+  {
+    "word": "mein",
+    "start": 17.122,
+    "end": 17.381
+  },
+  {
+    "word": "10",
+    "start": 17.381,
+    "end": 17.511
+  },
+  {
+    "word": "badi",
+    "start": 17.511,
+    "end": 17.77
+  },
+  {
+    "word": "deals",
+    "start": 17.77,
+    "end": 18.094
+  },
+  {
+    "word": "haath",
+    "start": 18.094,
+    "end": 18.418
+  },
+  {
+    "word": "se",
+    "start": 18.418,
+    "end": 18.547
+  },
+  {
+    "word": "nikal",
+    "start": 18.547,
+    "end": 18.871
+  },
+  {
+    "word": "gayi.",
+    "start": 18.871,
+    "end": 19.13
+  },
+  {
+    "word": "Asli",
+    "start": 19.68,
+    "end": 19.934
+  },
+  {
+    "word": "nuksaan",
+    "start": 19.934,
+    "end": 20.38
+  },
+  {
+    "word": "salary",
+    "start": 20.38,
+    "end": 20.761
+  },
+  {
+    "word": "ka",
+    "start": 20.761,
+    "end": 20.888
+  },
+  {
+    "word": "nahi",
+    "start": 20.888,
+    "end": 21.143
+  },
+  {
+    "word": "—",
+    "start": 21.143,
+    "end": 21.27
+  },
+  {
+    "word": "coaching",
+    "start": 21.54,
+    "end": 22.072
+  },
+  {
+    "word": "na",
+    "start": 22.072,
+    "end": 22.205
+  },
+  {
+    "word": "milne",
+    "start": 22.205,
+    "end": 22.537
+  },
+  {
+    "word": "ka",
+    "start": 22.537,
+    "end": 22.67
+  },
+  {
+    "word": "hai!",
+    "start": 22.67,
+    "end": 22.87
+  },
+  {
+    "word": "Yahi",
+    "start": 23.25,
+    "end": 23.488
+  },
+  {
+    "word": "kaam",
+    "start": 23.488,
+    "end": 23.727
+  },
+  {
+    "word": "karta",
+    "start": 23.727,
+    "end": 24.025
+  },
+  {
+    "word": "hai",
+    "start": 24.025,
+    "end": 24.204
+  },
+  {
+    "word": "ShopSignal.",
+    "start": 24.204,
+    "end": 24.8
+  },
+  {
+    "word": "Har",
+    "start": 25.14,
+    "end": 25.309
+  },
+  {
+    "word": "grahak",
+    "start": 25.309,
+    "end": 25.647
+  },
+  {
+    "word": "ke",
+    "start": 25.647,
+    "end": 25.76
+  },
+  {
+    "word": "jaane",
+    "start": 25.76,
+    "end": 26.042
+  },
+  {
+    "word": "ke",
+    "start": 26.042,
+    "end": 26.155
+  },
+  {
+    "word": "baad",
+    "start": 26.155,
+    "end": 26.38
+  },
+  {
+    "word": "30",
+    "start": 26.56,
+    "end": 26.679
+  },
+  {
+    "word": "second",
+    "start": 26.679,
+    "end": 27.037
+  },
+  {
+    "word": "mein",
+    "start": 27.037,
+    "end": 27.275
+  },
+  {
+    "word": "aapke",
+    "start": 27.275,
+    "end": 27.573
+  },
+  {
+    "word": "staff",
+    "start": 27.573,
+    "end": 27.871
+  },
+  {
+    "word": "ko",
+    "start": 27.871,
+    "end": 27.99
+  },
+  {
+    "word": "phone",
+    "start": 28.11,
+    "end": 28.354
+  },
+  {
+    "word": "par",
+    "start": 28.354,
+    "end": 28.501
+  },
+  {
+    "word": "batata",
+    "start": 28.501,
+    "end": 28.794
+  },
+  {
+    "word": "hai",
+    "start": 28.794,
+    "end": 28.94
+  },
+  {
+    "word": "kya",
+    "start": 29.07,
+    "end": 29.236
+  },
+  {
+    "word": "miss",
+    "start": 29.236,
+    "end": 29.458
+  },
+  {
+    "word": "hua,",
+    "start": 29.458,
+    "end": 29.68
+  },
+  {
+    "word": "aur",
+    "start": 29.87,
+    "end": 30.047
+  },
+  {
+    "word": "agli",
+    "start": 30.047,
+    "end": 30.283
+  },
+  {
+    "word": "deal",
+    "start": 30.283,
+    "end": 30.519
+  },
+  {
+    "word": "kaise",
+    "start": 30.519,
+    "end": 30.813
+  },
+  {
+    "word": "close",
+    "start": 30.813,
+    "end": 31.108
+  },
+  {
+    "word": "karni",
+    "start": 31.108,
+    "end": 31.403
+  },
+  {
+    "word": "hai.",
+    "start": 31.403,
+    "end": 31.58
+  },
+  {
+    "word": "Sasta",
+    "start": 31.94,
+    "end": 32.313
+  },
+  {
+    "word": "staff",
+    "start": 32.313,
+    "end": 32.686
+  },
+  {
+    "word": "bhi",
+    "start": 32.686,
+    "end": 32.91
+  },
+  {
+    "word": "top",
+    "start": 33.04,
+    "end": 33.196
+  },
+  {
+    "word": "closer",
+    "start": 33.196,
+    "end": 33.508
+  },
+  {
+    "word": "ban",
+    "start": 33.508,
+    "end": 33.664
+  },
+  {
+    "word": "jaata",
+    "start": 33.664,
+    "end": 33.924
+  },
+  {
+    "word": "hai!",
+    "start": 33.924,
+    "end": 34.08
+  },
+  {
+    "word": "Aapke",
+    "start": 34.48,
+    "end": 34.711
+  },
+  {
+    "word": "showroom",
+    "start": 34.711,
+    "end": 35.081
+  },
+  {
+    "word": "mein",
+    "start": 35.081,
+    "end": 35.266
+  },
+  {
+    "word": "kabhi",
+    "start": 35.266,
+    "end": 35.498
+  },
+  {
+    "word": "aisa",
+    "start": 35.498,
+    "end": 35.683
+  },
+  {
+    "word": "hua",
+    "start": 35.683,
+    "end": 35.821
+  },
+  {
+    "word": "hai?",
+    "start": 35.821,
+    "end": 35.96
+  },
+  {
+    "word": "Comment",
+    "start": 36.27,
+    "end": 36.541
+  },
+  {
+    "word": "mein",
+    "start": 36.541,
+    "end": 36.696
+  },
+  {
+    "word": "likho",
+    "start": 36.696,
+    "end": 36.89
+  },
+  {
+    "word": "PILOT,",
+    "start": 37.01,
+    "end": 37.33
+  },
+  {
+    "word": "free",
+    "start": 37.63,
+    "end": 37.91
+  },
+  {
+    "word": "14-day",
+    "start": 37.91,
+    "end": 38.26
+  },
+  {
+    "word": "trial",
+    "start": 38.26,
+    "end": 38.61
+  },
+  {
+    "word": "ke",
+    "start": 38.61,
+    "end": 38.75
+  },
+  {
+    "word": "liye!",
+    "start": 38.75,
+    "end": 39.03
+  }
+]

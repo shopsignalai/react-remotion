@@ -1,0 +1,2590 @@
+{
+  "audioFile": "audio/salesman_story.mp3",
+  "durationSeconds": 82.364,
+  "fps": 30,
+  "durationInFrames": 2471,
+  "words": [
+    {
+      "word": "Bees",
+      "start": 0.08,
+      "end": 0.377
+    },
+    {
+      "word": "minute",
+      "start": 0.377,
+      "end": 0.821
+    },
+    {
+      "word": "tak",
+      "start": 0.821,
+      "end": 1.044
+    },
+    {
+      "word": "customer",
+      "start": 1.044,
+      "end": 1.637,
+      "tone": "blue"
+    },
+    {
+      "word": "ke",
+      "start": 1.637,
+      "end": 1.785
+    },
+    {
+      "word": "saamne",
+      "start": 1.785,
+      "end": 2.23
+    },
+    {
+      "word": "poori",
+      "start": 2.38,
+      "end": 2.665
+    },
+    {
+      "word": "jaan",
+      "start": 2.665,
+      "end": 2.894
+    },
+    {
+      "word": "laga",
+      "start": 2.894,
+      "end": 3.122
+    },
+    {
+      "word": "di",
+      "start": 3.122,
+      "end": 3.236
+    },
+    {
+      "word": "—",
+      "start": 3.236,
+      "end": 3.35
+    },
+    {
+      "word": "feature,",
+      "start": 3.61,
+      "end": 4.28,
+      "tone": "blue"
+    },
+    {
+      "word": "discount,",
+      "start": 4.28,
+      "end": 5.046,
+      "tone": "blue"
+    },
+    {
+      "word": "offer,",
+      "start": 5.046,
+      "end": 5.524,
+      "tone": "blue"
+    },
+    {
+      "word": "sab",
+      "start": 5.524,
+      "end": 5.811
+    },
+    {
+      "word": "kuch.",
+      "start": 5.811,
+      "end": 6.29
+    },
+    {
+      "word": "Phir",
+      "start": 6.86,
+      "end": 7.033
+    },
+    {
+      "word": "bhi",
+      "start": 7.033,
+      "end": 7.163
+    },
+    {
+      "word": "woh",
+      "start": 7.163,
+      "end": 7.292
+    },
+    {
+      "word": "khaali",
+      "start": 7.292,
+      "end": 7.552
+    },
+    {
+      "word": "haath",
+      "start": 7.552,
+      "end": 7.768
+    },
+    {
+      "word": "nikal",
+      "start": 7.768,
+      "end": 7.984
+    },
+    {
+      "word": "gaya.",
+      "start": 7.984,
+      "end": 8.2
+    },
+    {
+      "word": "Aur",
+      "start": 8.51,
+      "end": 8.762
+    },
+    {
+      "word": "aaj",
+      "start": 8.762,
+      "end": 9.013
+    },
+    {
+      "word": "subah",
+      "start": 9.013,
+      "end": 9.432
+    },
+    {
+      "word": "se",
+      "start": 9.432,
+      "end": 9.6
+    },
+    {
+      "word": "yeh",
+      "start": 9.76,
+      "end": 9.882
+    },
+    {
+      "word": "paanchvi",
+      "start": 9.882,
+      "end": 10.206,
+      "tone": "emerald"
+    },
+    {
+      "word": "baar",
+      "start": 10.206,
+      "end": 10.368
+    },
+    {
+      "word": "hai.",
+      "start": 10.368,
+      "end": 10.53
+    },
+    {
+      "word": "Mann",
+      "start": 11.46,
+      "end": 11.754
+    },
+    {
+      "word": "mein",
+      "start": 11.754,
+      "end": 12.049
+    },
+    {
+      "word": "ek",
+      "start": 12.049,
+      "end": 12.196
+    },
+    {
+      "word": "hi",
+      "start": 12.196,
+      "end": 12.343
+    },
+    {
+      "word": "baat",
+      "start": 12.343,
+      "end": 12.637
+    },
+    {
+      "word": "ghoom",
+      "start": 12.637,
+      "end": 13.005
+    },
+    {
+      "word": "rahi",
+      "start": 13.005,
+      "end": 13.299
+    },
+    {
+      "word": "hai:",
+      "start": 13.299,
+      "end": 13.52
+    },
+    {
+      "word": "Yaar,",
+      "start": 13.88,
+      "end": 14.243
+    },
+    {
+      "word": "aaj",
+      "start": 14.243,
+      "end": 14.515
+    },
+    {
+      "word": "ka",
+      "start": 14.515,
+      "end": 14.697
+    },
+    {
+      "word": "bhi",
+      "start": 14.697,
+      "end": 14.969
+    },
+    {
+      "word": "commission",
+      "start": 14.969,
+      "end": 15.876,
+      "tone": "blue"
+    },
+    {
+      "word": "gaya.",
+      "start": 15.876,
+      "end": 16.33
+    },
+    {
+      "word": "Upar",
+      "start": 16.76,
+      "end": 17.008
+    },
+    {
+      "word": "se",
+      "start": 17.008,
+      "end": 17.132
+    },
+    {
+      "word": "shaam",
+      "start": 17.132,
+      "end": 17.443
+    },
+    {
+      "word": "ko",
+      "start": 17.443,
+      "end": 17.567
+    },
+    {
+      "word": "manager",
+      "start": 17.567,
+      "end": 18.001,
+      "tone": "blue"
+    },
+    {
+      "word": "ka",
+      "start": 18.001,
+      "end": 18.125
+    },
+    {
+      "word": "wahi",
+      "start": 18.125,
+      "end": 18.374
+    },
+    {
+      "word": "sawaal",
+      "start": 18.374,
+      "end": 18.746,
+      "tone": "blue"
+    },
+    {
+      "word": "—",
+      "start": 18.746,
+      "end": 18.87
+    },
+    {
+      "word": "customer",
+      "start": 19.39,
+      "end": 19.818,
+      "tone": "blue"
+    },
+    {
+      "word": "kyun",
+      "start": 19.818,
+      "end": 20.032
+    },
+    {
+      "word": "laut",
+      "start": 20.032,
+      "end": 20.246
+    },
+    {
+      "word": "gaya?",
+      "start": 20.246,
+      "end": 20.46
+    },
+    {
+      "word": "Aur",
+      "start": 20.92,
+      "end": 21.114
+    },
+    {
+      "word": "mere",
+      "start": 21.114,
+      "end": 21.374
+    },
+    {
+      "word": "paas",
+      "start": 21.374,
+      "end": 21.633
+    },
+    {
+      "word": "koi",
+      "start": 21.633,
+      "end": 21.827
+    },
+    {
+      "word": "jawaab",
+      "start": 21.827,
+      "end": 22.216
+    },
+    {
+      "word": "nahi.",
+      "start": 22.216,
+      "end": 22.54
+    },
+    {
+      "word": "Kyunki",
+      "start": 22.83,
+      "end": 23.192
+    },
+    {
+      "word": "mujhe",
+      "start": 23.192,
+      "end": 23.493
+    },
+    {
+      "word": "khud",
+      "start": 23.493,
+      "end": 23.734
+    },
+    {
+      "word": "nahi",
+      "start": 23.734,
+      "end": 23.975
+    },
+    {
+      "word": "pata",
+      "start": 23.975,
+      "end": 24.216
+    },
+    {
+      "word": "ki",
+      "start": 24.216,
+      "end": 24.336
+    },
+    {
+      "word": "galti",
+      "start": 24.336,
+      "end": 24.638,
+      "tone": "blue"
+    },
+    {
+      "word": "kahan",
+      "start": 24.638,
+      "end": 24.939
+    },
+    {
+      "word": "hui.",
+      "start": 24.939,
+      "end": 25.18
+    },
+    {
+      "word": "Sach",
+      "start": 25.92,
+      "end": 26.132
+    },
+    {
+      "word": "kahoon?",
+      "start": 26.132,
+      "end": 26.45
+    },
+    {
+      "word": "Zyadatar",
+      "start": 26.97,
+      "end": 27.579
+    },
+    {
+      "word": "deal",
+      "start": 27.579,
+      "end": 27.883
+    },
+    {
+      "word": "isliye",
+      "start": 27.883,
+      "end": 28.339
+    },
+    {
+      "word": "nahi",
+      "start": 28.339,
+      "end": 28.644
+    },
+    {
+      "word": "toot-ti",
+      "start": 28.644,
+      "end": 29.1
+    },
+    {
+      "word": "ki",
+      "start": 29.27,
+      "end": 29.385
+    },
+    {
+      "word": "aapne",
+      "start": 29.385,
+      "end": 29.673
+    },
+    {
+      "word": "koi",
+      "start": 29.673,
+      "end": 29.846
+    },
+    {
+      "word": "offer",
+      "start": 29.846,
+      "end": 30.134,
+      "tone": "blue"
+    },
+    {
+      "word": "chhod",
+      "start": 30.134,
+      "end": 30.422
+    },
+    {
+      "word": "diya.",
+      "start": 30.422,
+      "end": 30.71
+    },
+    {
+      "word": "Deal",
+      "start": 31.14,
+      "end": 31.447
+    },
+    {
+      "word": "wahan",
+      "start": 31.447,
+      "end": 31.83
+    },
+    {
+      "word": "toot-ti",
+      "start": 31.83,
+      "end": 32.29
+    },
+    {
+      "word": "hai",
+      "start": 32.29,
+      "end": 32.52
+    },
+    {
+      "word": "jahan",
+      "start": 32.64,
+      "end": 33.008
+    },
+    {
+      "word": "customer",
+      "start": 33.008,
+      "end": 33.596,
+      "tone": "blue"
+    },
+    {
+      "word": "ki",
+      "start": 33.596,
+      "end": 33.743
+    },
+    {
+      "word": "ek",
+      "start": 33.743,
+      "end": 33.89
+    },
+    {
+      "word": "chhoti",
+      "start": 33.89,
+      "end": 34.332
+    },
+    {
+      "word": "si",
+      "start": 34.332,
+      "end": 34.479
+    },
+    {
+      "word": "hichak",
+      "start": 34.479,
+      "end": 34.92
+    },
+    {
+      "word": "hum",
+      "start": 35.05,
+      "end": 35.225
+    },
+    {
+      "word": "sunkar",
+      "start": 35.225,
+      "end": 35.574
+    },
+    {
+      "word": "bhi",
+      "start": 35.574,
+      "end": 35.749
+    },
+    {
+      "word": "miss",
+      "start": 35.749,
+      "end": 35.982
+    },
+    {
+      "word": "kar",
+      "start": 35.982,
+      "end": 36.157
+    },
+    {
+      "word": "jaate",
+      "start": 36.157,
+      "end": 36.449
+    },
+    {
+      "word": "hain.",
+      "start": 36.449,
+      "end": 36.74
+    },
+    {
+      "word": "Kabhi",
+      "start": 37.22,
+      "end": 37.535
+    },
+    {
+      "word": "hum",
+      "start": 37.535,
+      "end": 37.725
+    },
+    {
+      "word": "saamne",
+      "start": 37.725,
+      "end": 38.103
+    },
+    {
+      "word": "wale",
+      "start": 38.103,
+      "end": 38.356
+    },
+    {
+      "word": "ki",
+      "start": 38.356,
+      "end": 38.482
+    },
+    {
+      "word": "sunne",
+      "start": 38.482,
+      "end": 38.797
+    },
+    {
+      "word": "ke",
+      "start": 38.797,
+      "end": 38.923
+    },
+    {
+      "word": "bajaye",
+      "start": 38.923,
+      "end": 39.302
+    },
+    {
+      "word": "khud",
+      "start": 39.302,
+      "end": 39.554
+    },
+    {
+      "word": "zyada",
+      "start": 39.554,
+      "end": 39.87
+    },
+    {
+      "word": "bol",
+      "start": 39.87,
+      "end": 40.059
+    },
+    {
+      "word": "jaate",
+      "start": 40.059,
+      "end": 40.375
+    },
+    {
+      "word": "hain.",
+      "start": 40.375,
+      "end": 40.69
+    },
+    {
+      "word": "Kabhi",
+      "start": 41.01,
+      "end": 41.345
+    },
+    {
+      "word": "uska",
+      "start": 41.345,
+      "end": 41.613
+    },
+    {
+      "word": "asli",
+      "start": 41.613,
+      "end": 41.881
+    },
+    {
+      "word": "doubt",
+      "start": 41.881,
+      "end": 42.216,
+      "tone": "blue"
+    },
+    {
+      "word": "—",
+      "start": 42.216,
+      "end": 42.35
+    },
+    {
+      "word": "jaise",
+      "start": 42.52,
+      "end": 42.826
+    },
+    {
+      "word": "online",
+      "start": 42.826,
+      "end": 43.194,
+      "tone": "blue"
+    },
+    {
+      "word": "price",
+      "start": 43.194,
+      "end": 43.5
+    },
+    {
+      "word": "ya",
+      "start": 43.5,
+      "end": 43.623
+    },
+    {
+      "word": "delivery",
+      "start": 43.623,
+      "end": 44.112,
+      "tone": "blue"
+    },
+    {
+      "word": "time",
+      "start": 44.112,
+      "end": 44.357
+    },
+    {
+      "word": "—",
+      "start": 44.357,
+      "end": 44.48
+    },
+    {
+      "word": "beech",
+      "start": 44.6,
+      "end": 44.863
+    },
+    {
+      "word": "mein",
+      "start": 44.863,
+      "end": 45.073
+    },
+    {
+      "word": "hi",
+      "start": 45.073,
+      "end": 45.179
+    },
+    {
+      "word": "reh",
+      "start": 45.179,
+      "end": 45.337
+    },
+    {
+      "word": "jaata",
+      "start": 45.337,
+      "end": 45.6
+    },
+    {
+      "word": "hai.",
+      "start": 45.6,
+      "end": 45.81
+    },
+    {
+      "word": "Aur",
+      "start": 46.14,
+      "end": 46.349
+    },
+    {
+      "word": "kabhi",
+      "start": 46.349,
+      "end": 46.698
+    },
+    {
+      "word": "poori",
+      "start": 46.698,
+      "end": 47.046
+    },
+    {
+      "word": "baat-cheet",
+      "start": 47.046,
+      "end": 47.674
+    },
+    {
+      "word": "ke",
+      "start": 47.674,
+      "end": 47.813
+    },
+    {
+      "word": "baad",
+      "start": 47.813,
+      "end": 48.092
+    },
+    {
+      "word": "sahi",
+      "start": 48.092,
+      "end": 48.371
+    },
+    {
+      "word": "waqt",
+      "start": 48.371,
+      "end": 48.65
+    },
+    {
+      "word": "par",
+      "start": 48.65,
+      "end": 48.859
+    },
+    {
+      "word": "closing",
+      "start": 48.859,
+      "end": 49.347,
+      "tone": "blue"
+    },
+    {
+      "word": "sawaal",
+      "start": 49.347,
+      "end": 49.765,
+      "tone": "blue"
+    },
+    {
+      "word": "hi",
+      "start": 49.765,
+      "end": 49.904
+    },
+    {
+      "word": "nahi",
+      "start": 49.904,
+      "end": 50.183
+    },
+    {
+      "word": "pooch",
+      "start": 50.183,
+      "end": 50.532
+    },
+    {
+      "word": "paate.",
+      "start": 50.532,
+      "end": 50.95
+    },
+    {
+      "word": "Apni",
+      "start": 51.58,
+      "end": 51.925
+    },
+    {
+      "word": "hi",
+      "start": 51.925,
+      "end": 52.098
+    },
+    {
+      "word": "galti",
+      "start": 52.098,
+      "end": 52.53,
+      "tone": "blue"
+    },
+    {
+      "word": "khud",
+      "start": 52.53,
+      "end": 52.875
+    },
+    {
+      "word": "pakadna",
+      "start": 52.875,
+      "end": 53.48
+    },
+    {
+      "word": "lagbhag",
+      "start": 53.72,
+      "end": 54.161
+    },
+    {
+      "word": "naamumkin",
+      "start": 54.161,
+      "end": 54.728
+    },
+    {
+      "word": "hai.",
+      "start": 54.728,
+      "end": 54.98
+    },
+    {
+      "word": "Yahin",
+      "start": 55.51,
+      "end": 55.832
+    },
+    {
+      "word": "kaam",
+      "start": 55.832,
+      "end": 56.09
+    },
+    {
+      "word": "aata",
+      "start": 56.09,
+      "end": 56.348
+    },
+    {
+      "word": "hai",
+      "start": 56.348,
+      "end": 56.541
+    },
+    {
+      "word": "ShopSignal.",
+      "start": 56.541,
+      "end": 57.25
+    },
+    {
+      "word": "Customer",
+      "start": 57.6,
+      "end": 58.156,
+      "tone": "blue"
+    },
+    {
+      "word": "ke",
+      "start": 58.156,
+      "end": 58.295
+    },
+    {
+      "word": "nikalte",
+      "start": 58.295,
+      "end": 58.781
+    },
+    {
+      "word": "hi",
+      "start": 58.781,
+      "end": 58.92
+    },
+    {
+      "word": "yeh",
+      "start": 59.04,
+      "end": 59.247
+    },
+    {
+      "word": "30",
+      "start": 59.247,
+      "end": 59.385,
+      "tone": "emerald"
+    },
+    {
+      "word": "second",
+      "start": 59.385,
+      "end": 59.799
+    },
+    {
+      "word": "mein",
+      "start": 59.799,
+      "end": 60.075
+    },
+    {
+      "word": "aapke",
+      "start": 60.075,
+      "end": 60.42
+    },
+    {
+      "word": "phone",
+      "start": 60.42,
+      "end": 60.764,
+      "tone": "blue"
+    },
+    {
+      "word": "par",
+      "start": 60.764,
+      "end": 60.971
+    },
+    {
+      "word": "saaf",
+      "start": 60.971,
+      "end": 61.247
+    },
+    {
+      "word": "aaina",
+      "start": 61.247,
+      "end": 61.592,
+      "tone": "blue"
+    },
+    {
+      "word": "dikhata",
+      "start": 61.592,
+      "end": 62.075
+    },
+    {
+      "word": "hai",
+      "start": 62.075,
+      "end": 62.282
+    },
+    {
+      "word": "—",
+      "start": 62.282,
+      "end": 62.42
+    },
+    {
+      "word": "ki",
+      "start": 62.6,
+      "end": 62.761
+    },
+    {
+      "word": "aapne",
+      "start": 62.761,
+      "end": 63.164
+    },
+    {
+      "word": "kitni",
+      "start": 63.164,
+      "end": 63.566
+    },
+    {
+      "word": "der",
+      "start": 63.566,
+      "end": 63.808
+    },
+    {
+      "word": "bola,",
+      "start": 63.808,
+      "end": 64.13
+    },
+    {
+      "word": "kaunsa",
+      "start": 64.48,
+      "end": 64.823
+    },
+    {
+      "word": "doubt",
+      "start": 64.823,
+      "end": 65.109,
+      "tone": "blue"
+    },
+    {
+      "word": "adhoora",
+      "start": 65.109,
+      "end": 65.51
+    },
+    {
+      "word": "reh",
+      "start": 65.51,
+      "end": 65.681
+    },
+    {
+      "word": "gaya,",
+      "start": 65.681,
+      "end": 65.91
+    },
+    {
+      "word": "aur",
+      "start": 66.1,
+      "end": 66.312
+    },
+    {
+      "word": "agli",
+      "start": 66.312,
+      "end": 66.595
+    },
+    {
+      "word": "deal",
+      "start": 66.595,
+      "end": 66.877
+    },
+    {
+      "word": "kaise",
+      "start": 66.877,
+      "end": 67.231
+    },
+    {
+      "word": "close",
+      "start": 67.231,
+      "end": 67.584,
+      "tone": "emerald"
+    },
+    {
+      "word": "karni",
+      "start": 67.584,
+      "end": 67.937
+    },
+    {
+      "word": "hai.",
+      "start": 67.937,
+      "end": 68.22
+    },
+    {
+      "word": "Ab",
+      "start": 68.56,
+      "end": 68.723
+    },
+    {
+      "word": "har",
+      "start": 68.723,
+      "end": 68.968
+    },
+    {
+      "word": "din",
+      "start": 68.968,
+      "end": 69.213
+    },
+    {
+      "word": "ek",
+      "start": 69.213,
+      "end": 69.376
+    },
+    {
+      "word": "jaisa",
+      "start": 69.376,
+      "end": 69.784
+    },
+    {
+      "word": "nahi",
+      "start": 69.784,
+      "end": 70.11
+    },
+    {
+      "word": "jaata.",
+      "start": 70.11,
+      "end": 70.6
+    },
+    {
+      "word": "Har",
+      "start": 70.79,
+      "end": 70.998
+    },
+    {
+      "word": "agli",
+      "start": 70.998,
+      "end": 71.276
+    },
+    {
+      "word": "deal",
+      "start": 71.276,
+      "end": 71.554
+    },
+    {
+      "word": "pichhli",
+      "start": 71.554,
+      "end": 72.04
+    },
+    {
+      "word": "se",
+      "start": 72.04,
+      "end": 72.179
+    },
+    {
+      "word": "behtar",
+      "start": 72.179,
+      "end": 72.596,
+      "tone": "emerald"
+    },
+    {
+      "word": "hoti",
+      "start": 72.596,
+      "end": 72.873
+    },
+    {
+      "word": "hai...",
+      "start": 72.873,
+      "end": 73.29
+    },
+    {
+      "word": "aur",
+      "start": 73.49,
+      "end": 73.663
+    },
+    {
+      "word": "commission",
+      "start": 73.663,
+      "end": 74.239,
+      "tone": "blue"
+    },
+    {
+      "word": "bhi.",
+      "start": 74.239,
+      "end": 74.47
+    },
+    {
+      "word": "ShopSignal",
+      "start": 74.94,
+      "end": 75.744,
+      "tone": "blue"
+    },
+    {
+      "word": "—",
+      "start": 75.744,
+      "end": 75.905
+    },
+    {
+      "word": "jasoosi",
+      "start": 75.905,
+      "end": 76.468
+    },
+    {
+      "word": "nahi,",
+      "start": 76.468,
+      "end": 76.79
+    },
+    {
+      "word": "aapka",
+      "start": 76.91,
+      "end": 77.275
+    },
+    {
+      "word": "personal",
+      "start": 77.275,
+      "end": 77.858,
+      "tone": "blue"
+    },
+    {
+      "word": "sales",
+      "start": 77.858,
+      "end": 78.222
+    },
+    {
+      "word": "coach.",
+      "start": 78.222,
+      "end": 78.66
+    },
+    {
+      "word": "Free",
+      "start": 79.02,
+      "end": 79.285
+    },
+    {
+      "word": "14-day",
+      "start": 79.285,
+      "end": 79.616,
+      "tone": "emerald"
+    },
+    {
+      "word": "pilot",
+      "start": 79.616,
+      "end": 79.947,
+      "tone": "emerald"
+    },
+    {
+      "word": "book",
+      "start": 79.947,
+      "end": 80.212
+    },
+    {
+      "word": "karein",
+      "start": 80.212,
+      "end": 80.61
+    },
+    {
+      "word": "shopsignal.in",
+      "start": 80.79,
+      "end": 81.769,
+      "tone": "emerald"
+    },
+    {
+      "word": "par.",
+      "start": 81.769,
+      "end": 82.07
+    }
+  ],
+  "phrases": [
+    {
+      "start": 0.08,
+      "end": 2.23,
+      "words": [
+        {
+          "word": "Bees",
+          "start": 0.08,
+          "end": 0.377
+        },
+        {
+          "word": "minute",
+          "start": 0.377,
+          "end": 0.821
+        },
+        {
+          "word": "tak",
+          "start": 0.821,
+          "end": 1.044
+        },
+        {
+          "word": "customer",
+          "start": 1.044,
+          "end": 1.637,
+          "tone": "blue"
+        },
+        {
+          "word": "ke",
+          "start": 1.637,
+          "end": 1.785
+        },
+        {
+          "word": "saamne",
+          "start": 1.785,
+          "end": 2.23
+        }
+      ]
+    },
+    {
+      "start": 2.38,
+      "end": 3.35,
+      "words": [
+        {
+          "word": "poori",
+          "start": 2.38,
+          "end": 2.665
+        },
+        {
+          "word": "jaan",
+          "start": 2.665,
+          "end": 2.894
+        },
+        {
+          "word": "laga",
+          "start": 2.894,
+          "end": 3.122
+        },
+        {
+          "word": "di",
+          "start": 3.122,
+          "end": 3.236
+        },
+        {
+          "word": "—",
+          "start": 3.236,
+          "end": 3.35
+        }
+      ]
+    },
+    {
+      "start": 3.61,
+      "end": 6.29,
+      "words": [
+        {
+          "word": "feature,",
+          "start": 3.61,
+          "end": 4.28,
+          "tone": "blue"
+        },
+        {
+          "word": "discount,",
+          "start": 4.28,
+          "end": 5.046,
+          "tone": "blue"
+        },
+        {
+          "word": "offer,",
+          "start": 5.046,
+          "end": 5.524,
+          "tone": "blue"
+        },
+        {
+          "word": "sab",
+          "start": 5.524,
+          "end": 5.811
+        },
+        {
+          "word": "kuch.",
+          "start": 5.811,
+          "end": 6.29
+        }
+      ]
+    },
+    {
+      "start": 6.86,
+      "end": 8.2,
+      "words": [
+        {
+          "word": "Phir",
+          "start": 6.86,
+          "end": 7.033
+        },
+        {
+          "word": "bhi",
+          "start": 7.033,
+          "end": 7.163
+        },
+        {
+          "word": "woh",
+          "start": 7.163,
+          "end": 7.292
+        },
+        {
+          "word": "khaali",
+          "start": 7.292,
+          "end": 7.552
+        },
+        {
+          "word": "haath",
+          "start": 7.552,
+          "end": 7.768
+        },
+        {
+          "word": "nikal",
+          "start": 7.768,
+          "end": 7.984
+        },
+        {
+          "word": "gaya.",
+          "start": 7.984,
+          "end": 8.2
+        }
+      ]
+    },
+    {
+      "start": 8.51,
+      "end": 9.6,
+      "words": [
+        {
+          "word": "Aur",
+          "start": 8.51,
+          "end": 8.762
+        },
+        {
+          "word": "aaj",
+          "start": 8.762,
+          "end": 9.013
+        },
+        {
+          "word": "subah",
+          "start": 9.013,
+          "end": 9.432
+        },
+        {
+          "word": "se",
+          "start": 9.432,
+          "end": 9.6
+        }
+      ]
+    },
+    {
+      "start": 9.76,
+      "end": 10.53,
+      "words": [
+        {
+          "word": "yeh",
+          "start": 9.76,
+          "end": 9.882
+        },
+        {
+          "word": "paanchvi",
+          "start": 9.882,
+          "end": 10.206,
+          "tone": "emerald"
+        },
+        {
+          "word": "baar",
+          "start": 10.206,
+          "end": 10.368
+        },
+        {
+          "word": "hai.",
+          "start": 10.368,
+          "end": 10.53
+        }
+      ]
+    },
+    {
+      "start": 11.46,
+      "end": 13.52,
+      "words": [
+        {
+          "word": "Mann",
+          "start": 11.46,
+          "end": 11.754
+        },
+        {
+          "word": "mein",
+          "start": 11.754,
+          "end": 12.049
+        },
+        {
+          "word": "ek",
+          "start": 12.049,
+          "end": 12.196
+        },
+        {
+          "word": "hi",
+          "start": 12.196,
+          "end": 12.343
+        },
+        {
+          "word": "baat",
+          "start": 12.343,
+          "end": 12.637
+        },
+        {
+          "word": "ghoom",
+          "start": 12.637,
+          "end": 13.005
+        },
+        {
+          "word": "rahi",
+          "start": 13.005,
+          "end": 13.299
+        },
+        {
+          "word": "hai:",
+          "start": 13.299,
+          "end": 13.52
+        }
+      ]
+    },
+    {
+      "start": 13.88,
+      "end": 16.33,
+      "words": [
+        {
+          "word": "Yaar,",
+          "start": 13.88,
+          "end": 14.243
+        },
+        {
+          "word": "aaj",
+          "start": 14.243,
+          "end": 14.515
+        },
+        {
+          "word": "ka",
+          "start": 14.515,
+          "end": 14.697
+        },
+        {
+          "word": "bhi",
+          "start": 14.697,
+          "end": 14.969
+        },
+        {
+          "word": "commission",
+          "start": 14.969,
+          "end": 15.876,
+          "tone": "blue"
+        },
+        {
+          "word": "gaya.",
+          "start": 15.876,
+          "end": 16.33
+        }
+      ]
+    },
+    {
+      "start": 16.76,
+      "end": 18.87,
+      "words": [
+        {
+          "word": "Upar",
+          "start": 16.76,
+          "end": 17.008
+        },
+        {
+          "word": "se",
+          "start": 17.008,
+          "end": 17.132
+        },
+        {
+          "word": "shaam",
+          "start": 17.132,
+          "end": 17.443
+        },
+        {
+          "word": "ko",
+          "start": 17.443,
+          "end": 17.567
+        },
+        {
+          "word": "manager",
+          "start": 17.567,
+          "end": 18.001,
+          "tone": "blue"
+        },
+        {
+          "word": "ka",
+          "start": 18.001,
+          "end": 18.125
+        },
+        {
+          "word": "wahi",
+          "start": 18.125,
+          "end": 18.374
+        },
+        {
+          "word": "sawaal",
+          "start": 18.374,
+          "end": 18.746,
+          "tone": "blue"
+        },
+        {
+          "word": "—",
+          "start": 18.746,
+          "end": 18.87
+        }
+      ]
+    },
+    {
+      "start": 19.39,
+      "end": 20.46,
+      "words": [
+        {
+          "word": "customer",
+          "start": 19.39,
+          "end": 19.818,
+          "tone": "blue"
+        },
+        {
+          "word": "kyun",
+          "start": 19.818,
+          "end": 20.032
+        },
+        {
+          "word": "laut",
+          "start": 20.032,
+          "end": 20.246
+        },
+        {
+          "word": "gaya?",
+          "start": 20.246,
+          "end": 20.46
+        }
+      ]
+    },
+    {
+      "start": 20.92,
+      "end": 22.54,
+      "words": [
+        {
+          "word": "Aur",
+          "start": 20.92,
+          "end": 21.114
+        },
+        {
+          "word": "mere",
+          "start": 21.114,
+          "end": 21.374
+        },
+        {
+          "word": "paas",
+          "start": 21.374,
+          "end": 21.633
+        },
+        {
+          "word": "koi",
+          "start": 21.633,
+          "end": 21.827
+        },
+        {
+          "word": "jawaab",
+          "start": 21.827,
+          "end": 22.216
+        },
+        {
+          "word": "nahi.",
+          "start": 22.216,
+          "end": 22.54
+        }
+      ]
+    },
+    {
+      "start": 22.83,
+      "end": 25.18,
+      "words": [
+        {
+          "word": "Kyunki",
+          "start": 22.83,
+          "end": 23.192
+        },
+        {
+          "word": "mujhe",
+          "start": 23.192,
+          "end": 23.493
+        },
+        {
+          "word": "khud",
+          "start": 23.493,
+          "end": 23.734
+        },
+        {
+          "word": "nahi",
+          "start": 23.734,
+          "end": 23.975
+        },
+        {
+          "word": "pata",
+          "start": 23.975,
+          "end": 24.216
+        },
+        {
+          "word": "ki",
+          "start": 24.216,
+          "end": 24.336
+        },
+        {
+          "word": "galti",
+          "start": 24.336,
+          "end": 24.638,
+          "tone": "blue"
+        },
+        {
+          "word": "kahan",
+          "start": 24.638,
+          "end": 24.939
+        },
+        {
+          "word": "hui.",
+          "start": 24.939,
+          "end": 25.18
+        }
+      ]
+    },
+    {
+      "start": 25.92,
+      "end": 26.45,
+      "words": [
+        {
+          "word": "Sach",
+          "start": 25.92,
+          "end": 26.132
+        },
+        {
+          "word": "kahoon?",
+          "start": 26.132,
+          "end": 26.45
+        }
+      ]
+    },
+    {
+      "start": 26.97,
+      "end": 29.1,
+      "words": [
+        {
+          "word": "Zyadatar",
+          "start": 26.97,
+          "end": 27.579
+        },
+        {
+          "word": "deal",
+          "start": 27.579,
+          "end": 27.883
+        },
+        {
+          "word": "isliye",
+          "start": 27.883,
+          "end": 28.339
+        },
+        {
+          "word": "nahi",
+          "start": 28.339,
+          "end": 28.644
+        },
+        {
+          "word": "toot-ti",
+          "start": 28.644,
+          "end": 29.1
+        }
+      ]
+    },
+    {
+      "start": 29.27,
+      "end": 30.71,
+      "words": [
+        {
+          "word": "ki",
+          "start": 29.27,
+          "end": 29.385
+        },
+        {
+          "word": "aapne",
+          "start": 29.385,
+          "end": 29.673
+        },
+        {
+          "word": "koi",
+          "start": 29.673,
+          "end": 29.846
+        },
+        {
+          "word": "offer",
+          "start": 29.846,
+          "end": 30.134,
+          "tone": "blue"
+        },
+        {
+          "word": "chhod",
+          "start": 30.134,
+          "end": 30.422
+        },
+        {
+          "word": "diya.",
+          "start": 30.422,
+          "end": 30.71
+        }
+      ]
+    },
+    {
+      "start": 31.14,
+      "end": 32.52,
+      "words": [
+        {
+          "word": "Deal",
+          "start": 31.14,
+          "end": 31.447
+        },
+        {
+          "word": "wahan",
+          "start": 31.447,
+          "end": 31.83
+        },
+        {
+          "word": "toot-ti",
+          "start": 31.83,
+          "end": 32.29
+        },
+        {
+          "word": "hai",
+          "start": 32.29,
+          "end": 32.52
+        }
+      ]
+    },
+    {
+      "start": 32.64,
+      "end": 34.92,
+      "words": [
+        {
+          "word": "jahan",
+          "start": 32.64,
+          "end": 33.008
+        },
+        {
+          "word": "customer",
+          "start": 33.008,
+          "end": 33.596,
+          "tone": "blue"
+        },
+        {
+          "word": "ki",
+          "start": 33.596,
+          "end": 33.743
+        },
+        {
+          "word": "ek",
+          "start": 33.743,
+          "end": 33.89
+        },
+        {
+          "word": "chhoti",
+          "start": 33.89,
+          "end": 34.332
+        },
+        {
+          "word": "si",
+          "start": 34.332,
+          "end": 34.479
+        },
+        {
+          "word": "hichak",
+          "start": 34.479,
+          "end": 34.92
+        }
+      ]
+    },
+    {
+      "start": 35.05,
+      "end": 36.74,
+      "words": [
+        {
+          "word": "hum",
+          "start": 35.05,
+          "end": 35.225
+        },
+        {
+          "word": "sunkar",
+          "start": 35.225,
+          "end": 35.574
+        },
+        {
+          "word": "bhi",
+          "start": 35.574,
+          "end": 35.749
+        },
+        {
+          "word": "miss",
+          "start": 35.749,
+          "end": 35.982
+        },
+        {
+          "word": "kar",
+          "start": 35.982,
+          "end": 36.157
+        },
+        {
+          "word": "jaate",
+          "start": 36.157,
+          "end": 36.449
+        },
+        {
+          "word": "hain.",
+          "start": 36.449,
+          "end": 36.74
+        }
+      ]
+    },
+    {
+      "start": 37.22,
+      "end": 40.69,
+      "words": [
+        {
+          "word": "Kabhi",
+          "start": 37.22,
+          "end": 37.535
+        },
+        {
+          "word": "hum",
+          "start": 37.535,
+          "end": 37.725
+        },
+        {
+          "word": "saamne",
+          "start": 37.725,
+          "end": 38.103
+        },
+        {
+          "word": "wale",
+          "start": 38.103,
+          "end": 38.356
+        },
+        {
+          "word": "ki",
+          "start": 38.356,
+          "end": 38.482
+        },
+        {
+          "word": "sunne",
+          "start": 38.482,
+          "end": 38.797
+        },
+        {
+          "word": "ke",
+          "start": 38.797,
+          "end": 38.923
+        },
+        {
+          "word": "bajaye",
+          "start": 38.923,
+          "end": 39.302
+        },
+        {
+          "word": "khud",
+          "start": 39.302,
+          "end": 39.554
+        },
+        {
+          "word": "zyada",
+          "start": 39.554,
+          "end": 39.87
+        },
+        {
+          "word": "bol",
+          "start": 39.87,
+          "end": 40.059
+        },
+        {
+          "word": "jaate",
+          "start": 40.059,
+          "end": 40.375
+        },
+        {
+          "word": "hain.",
+          "start": 40.375,
+          "end": 40.69
+        }
+      ]
+    },
+    {
+      "start": 41.01,
+      "end": 42.35,
+      "words": [
+        {
+          "word": "Kabhi",
+          "start": 41.01,
+          "end": 41.345
+        },
+        {
+          "word": "uska",
+          "start": 41.345,
+          "end": 41.613
+        },
+        {
+          "word": "asli",
+          "start": 41.613,
+          "end": 41.881
+        },
+        {
+          "word": "doubt",
+          "start": 41.881,
+          "end": 42.216,
+          "tone": "blue"
+        },
+        {
+          "word": "—",
+          "start": 42.216,
+          "end": 42.35
+        }
+      ]
+    },
+    {
+      "start": 42.52,
+      "end": 44.48,
+      "words": [
+        {
+          "word": "jaise",
+          "start": 42.52,
+          "end": 42.826
+        },
+        {
+          "word": "online",
+          "start": 42.826,
+          "end": 43.194,
+          "tone": "blue"
+        },
+        {
+          "word": "price",
+          "start": 43.194,
+          "end": 43.5
+        },
+        {
+          "word": "ya",
+          "start": 43.5,
+          "end": 43.623
+        },
+        {
+          "word": "delivery",
+          "start": 43.623,
+          "end": 44.112,
+          "tone": "blue"
+        },
+        {
+          "word": "time",
+          "start": 44.112,
+          "end": 44.357
+        },
+        {
+          "word": "—",
+          "start": 44.357,
+          "end": 44.48
+        }
+      ]
+    },
+    {
+      "start": 44.6,
+      "end": 45.81,
+      "words": [
+        {
+          "word": "beech",
+          "start": 44.6,
+          "end": 44.863
+        },
+        {
+          "word": "mein",
+          "start": 44.863,
+          "end": 45.073
+        },
+        {
+          "word": "hi",
+          "start": 45.073,
+          "end": 45.179
+        },
+        {
+          "word": "reh",
+          "start": 45.179,
+          "end": 45.337
+        },
+        {
+          "word": "jaata",
+          "start": 45.337,
+          "end": 45.6
+        },
+        {
+          "word": "hai.",
+          "start": 45.6,
+          "end": 45.81
+        }
+      ]
+    },
+    {
+      "start": 46.14,
+      "end": 50.95,
+      "words": [
+        {
+          "word": "Aur",
+          "start": 46.14,
+          "end": 46.349
+        },
+        {
+          "word": "kabhi",
+          "start": 46.349,
+          "end": 46.698
+        },
+        {
+          "word": "poori",
+          "start": 46.698,
+          "end": 47.046
+        },
+        {
+          "word": "baat-cheet",
+          "start": 47.046,
+          "end": 47.674
+        },
+        {
+          "word": "ke",
+          "start": 47.674,
+          "end": 47.813
+        },
+        {
+          "word": "baad",
+          "start": 47.813,
+          "end": 48.092
+        },
+        {
+          "word": "sahi",
+          "start": 48.092,
+          "end": 48.371
+        },
+        {
+          "word": "waqt",
+          "start": 48.371,
+          "end": 48.65
+        },
+        {
+          "word": "par",
+          "start": 48.65,
+          "end": 48.859
+        },
+        {
+          "word": "closing",
+          "start": 48.859,
+          "end": 49.347,
+          "tone": "blue"
+        },
+        {
+          "word": "sawaal",
+          "start": 49.347,
+          "end": 49.765,
+          "tone": "blue"
+        },
+        {
+          "word": "hi",
+          "start": 49.765,
+          "end": 49.904
+        },
+        {
+          "word": "nahi",
+          "start": 49.904,
+          "end": 50.183
+        },
+        {
+          "word": "pooch",
+          "start": 50.183,
+          "end": 50.532
+        },
+        {
+          "word": "paate.",
+          "start": 50.532,
+          "end": 50.95
+        }
+      ]
+    },
+    {
+      "start": 51.58,
+      "end": 53.48,
+      "words": [
+        {
+          "word": "Apni",
+          "start": 51.58,
+          "end": 51.925
+        },
+        {
+          "word": "hi",
+          "start": 51.925,
+          "end": 52.098
+        },
+        {
+          "word": "galti",
+          "start": 52.098,
+          "end": 52.53,
+          "tone": "blue"
+        },
+        {
+          "word": "khud",
+          "start": 52.53,
+          "end": 52.875
+        },
+        {
+          "word": "pakadna",
+          "start": 52.875,
+          "end": 53.48
+        }
+      ]
+    },
+    {
+      "start": 53.72,
+      "end": 54.98,
+      "words": [
+        {
+          "word": "lagbhag",
+          "start": 53.72,
+          "end": 54.161
+        },
+        {
+          "word": "naamumkin",
+          "start": 54.161,
+          "end": 54.728
+        },
+        {
+          "word": "hai.",
+          "start": 54.728,
+          "end": 54.98
+        }
+      ]
+    },
+    {
+      "start": 55.51,
+      "end": 57.25,
+      "words": [
+        {
+          "word": "Yahin",
+          "start": 55.51,
+          "end": 55.832
+        },
+        {
+          "word": "kaam",
+          "start": 55.832,
+          "end": 56.09
+        },
+        {
+          "word": "aata",
+          "start": 56.09,
+          "end": 56.348
+        },
+        {
+          "word": "hai",
+          "start": 56.348,
+          "end": 56.541
+        },
+        {
+          "word": "ShopSignal.",
+          "start": 56.541,
+          "end": 57.25
+        }
+      ]
+    },
+    {
+      "start": 57.6,
+      "end": 58.92,
+      "words": [
+        {
+          "word": "Customer",
+          "start": 57.6,
+          "end": 58.156,
+          "tone": "blue"
+        },
+        {
+          "word": "ke",
+          "start": 58.156,
+          "end": 58.295
+        },
+        {
+          "word": "nikalte",
+          "start": 58.295,
+          "end": 58.781
+        },
+        {
+          "word": "hi",
+          "start": 58.781,
+          "end": 58.92
+        }
+      ]
+    },
+    {
+      "start": 59.04,
+      "end": 62.42,
+      "words": [
+        {
+          "word": "yeh",
+          "start": 59.04,
+          "end": 59.247
+        },
+        {
+          "word": "30",
+          "start": 59.247,
+          "end": 59.385,
+          "tone": "emerald"
+        },
+        {
+          "word": "second",
+          "start": 59.385,
+          "end": 59.799
+        },
+        {
+          "word": "mein",
+          "start": 59.799,
+          "end": 60.075
+        },
+        {
+          "word": "aapke",
+          "start": 60.075,
+          "end": 60.42
+        },
+        {
+          "word": "phone",
+          "start": 60.42,
+          "end": 60.764,
+          "tone": "blue"
+        },
+        {
+          "word": "par",
+          "start": 60.764,
+          "end": 60.971
+        },
+        {
+          "word": "saaf",
+          "start": 60.971,
+          "end": 61.247
+        },
+        {
+          "word": "aaina",
+          "start": 61.247,
+          "end": 61.592,
+          "tone": "blue"
+        },
+        {
+          "word": "dikhata",
+          "start": 61.592,
+          "end": 62.075
+        },
+        {
+          "word": "hai",
+          "start": 62.075,
+          "end": 62.282
+        },
+        {
+          "word": "—",
+          "start": 62.282,
+          "end": 62.42
+        }
+      ]
+    },
+    {
+      "start": 62.6,
+      "end": 64.13,
+      "words": [
+        {
+          "word": "ki",
+          "start": 62.6,
+          "end": 62.761
+        },
+        {
+          "word": "aapne",
+          "start": 62.761,
+          "end": 63.164
+        },
+        {
+          "word": "kitni",
+          "start": 63.164,
+          "end": 63.566
+        },
+        {
+          "word": "der",
+          "start": 63.566,
+          "end": 63.808
+        },
+        {
+          "word": "bola,",
+          "start": 63.808,
+          "end": 64.13
+        }
+      ]
+    },
+    {
+      "start": 64.48,
+      "end": 65.91,
+      "words": [
+        {
+          "word": "kaunsa",
+          "start": 64.48,
+          "end": 64.823
+        },
+        {
+          "word": "doubt",
+          "start": 64.823,
+          "end": 65.109,
+          "tone": "blue"
+        },
+        {
+          "word": "adhoora",
+          "start": 65.109,
+          "end": 65.51
+        },
+        {
+          "word": "reh",
+          "start": 65.51,
+          "end": 65.681
+        },
+        {
+          "word": "gaya,",
+          "start": 65.681,
+          "end": 65.91
+        }
+      ]
+    },
+    {
+      "start": 66.1,
+      "end": 68.22,
+      "words": [
+        {
+          "word": "aur",
+          "start": 66.1,
+          "end": 66.312
+        },
+        {
+          "word": "agli",
+          "start": 66.312,
+          "end": 66.595
+        },
+        {
+          "word": "deal",
+          "start": 66.595,
+          "end": 66.877
+        },
+        {
+          "word": "kaise",
+          "start": 66.877,
+          "end": 67.231
+        },
+        {
+          "word": "close",
+          "start": 67.231,
+          "end": 67.584,
+          "tone": "emerald"
+        },
+        {
+          "word": "karni",
+          "start": 67.584,
+          "end": 67.937
+        },
+        {
+          "word": "hai.",
+          "start": 67.937,
+          "end": 68.22
+        }
+      ]
+    },
+    {
+      "start": 68.56,
+      "end": 70.6,
+      "words": [
+        {
+          "word": "Ab",
+          "start": 68.56,
+          "end": 68.723
+        },
+        {
+          "word": "har",
+          "start": 68.723,
+          "end": 68.968
+        },
+        {
+          "word": "din",
+          "start": 68.968,
+          "end": 69.213
+        },
+        {
+          "word": "ek",
+          "start": 69.213,
+          "end": 69.376
+        },
+        {
+          "word": "jaisa",
+          "start": 69.376,
+          "end": 69.784
+        },
+        {
+          "word": "nahi",
+          "start": 69.784,
+          "end": 70.11
+        },
+        {
+          "word": "jaata.",
+          "start": 70.11,
+          "end": 70.6
+        }
+      ]
+    },
+    {
+      "start": 70.79,
+      "end": 73.29,
+      "words": [
+        {
+          "word": "Har",
+          "start": 70.79,
+          "end": 70.998
+        },
+        {
+          "word": "agli",
+          "start": 70.998,
+          "end": 71.276
+        },
+        {
+          "word": "deal",
+          "start": 71.276,
+          "end": 71.554
+        },
+        {
+          "word": "pichhli",
+          "start": 71.554,
+          "end": 72.04
+        },
+        {
+          "word": "se",
+          "start": 72.04,
+          "end": 72.179
+        },
+        {
+          "word": "behtar",
+          "start": 72.179,
+          "end": 72.596,
+          "tone": "emerald"
+        },
+        {
+          "word": "hoti",
+          "start": 72.596,
+          "end": 72.873
+        },
+        {
+          "word": "hai...",
+          "start": 72.873,
+          "end": 73.29
+        }
+      ]
+    },
+    {
+      "start": 73.49,
+      "end": 74.47,
+      "words": [
+        {
+          "word": "aur",
+          "start": 73.49,
+          "end": 73.663
+        },
+        {
+          "word": "commission",
+          "start": 73.663,
+          "end": 74.239,
+          "tone": "blue"
+        },
+        {
+          "word": "bhi.",
+          "start": 74.239,
+          "end": 74.47
+        }
+      ]
+    },
+    {
+      "start": 74.94,
+      "end": 76.79,
+      "words": [
+        {
+          "word": "ShopSignal",
+          "start": 74.94,
+          "end": 75.744,
+          "tone": "blue"
+        },
+        {
+          "word": "—",
+          "start": 75.744,
+          "end": 75.905
+        },
+        {
+          "word": "jasoosi",
+          "start": 75.905,
+          "end": 76.468
+        },
+        {
+          "word": "nahi,",
+          "start": 76.468,
+          "end": 76.79
+        }
+      ]
+    },
+    {
+      "start": 76.91,
+      "end": 78.66,
+      "words": [
+        {
+          "word": "aapka",
+          "start": 76.91,
+          "end": 77.275
+        },
+        {
+          "word": "personal",
+          "start": 77.275,
+          "end": 77.858,
+          "tone": "blue"
+        },
+        {
+          "word": "sales",
+          "start": 77.858,
+          "end": 78.222
+        },
+        {
+          "word": "coach.",
+          "start": 78.222,
+          "end": 78.66
+        }
+      ]
+    },
+    {
+      "start": 79.02,
+      "end": 80.61,
+      "words": [
+        {
+          "word": "Free",
+          "start": 79.02,
+          "end": 79.285
+        },
+        {
+          "word": "14-day",
+          "start": 79.285,
+          "end": 79.616,
+          "tone": "emerald"
+        },
+        {
+          "word": "pilot",
+          "start": 79.616,
+          "end": 79.947,
+          "tone": "emerald"
+        },
+        {
+          "word": "book",
+          "start": 79.947,
+          "end": 80.212
+        },
+        {
+          "word": "karein",
+          "start": 80.212,
+          "end": 80.61
+        }
+      ]
+    },
+    {
+      "start": 80.79,
+      "end": 82.07,
+      "words": [
+        {
+          "word": "shopsignal.in",
+          "start": 80.79,
+          "end": 81.769,
+          "tone": "emerald"
+        },
+        {
+          "word": "par.",
+          "start": 81.769,
+          "end": 82.07
+        }
+      ]
+    }
+  ]
+}
