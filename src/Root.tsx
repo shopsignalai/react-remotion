@@ -69,6 +69,10 @@ import {
   DiscountPart5V2Reel,
   type DiscountPart5V2ReelProps,
 } from "./DiscountPart5V2Reel";
+import {
+  SaamneWalaPart6PureRemotion,
+  type SaamneWalaPart6PureRemotionProps,
+} from "./SaamneWalaPart6PureRemotion";
 import { DEFAULT_TIMELINE } from "./data/timeline";
 import { STORY_DURATION } from "./story/storyData";
 import { SHORT_STORY_DURATION } from "./story/storyShortData";
@@ -80,6 +84,7 @@ import { ONLINE_PART3_DURATION } from "./onlinePart3Reel/onlinePart3Data";
 import { FAMILY_PART4_DURATION } from "./familyPart4Reel/familyPart4Data";
 import { DISCOUNT_PART5_DURATION } from "./discountPart5Reel/discountPart5Data";
 import { DISCOUNT_PART5_V2_DURATION } from "./discountPart5Reel/discountPart5V2Data";
+import { PART6_DURATION } from "./saamneWalaPart6/part6Data";
 import {
   AUDIO_SKIT_DURATION,
 } from "./skit/skitData";
@@ -436,6 +441,26 @@ const calculateDiscountPart5V2Metadata: CalculateMetadataFunction<
   }
 };
 
+const calculatePart6PureMetadata: CalculateMetadataFunction<
+  SaamneWalaPart6PureRemotionProps
+> = async ({ props, abortSignal }) => {
+  const audioPath = props.audioFile || "audio/saamne-wala-part6-viral.mp3";
+
+  try {
+    const durationInSeconds = await getAudioDurationInSeconds(
+      staticFile(audioPath),
+      abortSignal,
+    );
+    return {
+      durationInFrames: Math.max(1, Math.ceil(durationInSeconds * FPS)),
+    };
+  } catch {
+    return {
+      durationInFrames: PART6_DURATION,
+    };
+  }
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -629,6 +654,18 @@ export const RemotionRoot: React.FC = () => {
         calculateMetadata={calculateDiscountPart5V2Metadata}
         defaultProps={{
           audioFile: "audio/discount-part5-v2.mp3",
+        }}
+      />
+      <Composition
+        id="SaamneWalaPart6PureRemotion"
+        component={SaamneWalaPart6PureRemotion}
+        durationInFrames={PART6_DURATION}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        calculateMetadata={calculatePart6PureMetadata}
+        defaultProps={{
+          audioFile: "audio/saamne-wala-part6-viral.mp3",
         }}
       />
     </>
