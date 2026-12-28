@@ -19,8 +19,9 @@ import {
   Part6Scene1Hook,
   Part6Scene2Mistakes,
   Part6Scene3Rehook,
-  Part6Scene4Questions,
-  Part6Scene5Outro,
+  Part6Scene4Question1,
+  Part6Scene5Question2,
+  Part6Scene6Outro,
 } from "./saamneWalaPart6/Part6Scenes";
 
 export type SaamneWalaPart6PureRemotionProps = {
@@ -45,12 +46,14 @@ export const SaamneWalaPart6PureRemotion: React.FC<
   const s3From = fAt(PART6_SCENES.scene3.from);
   const s4From = fAt(PART6_SCENES.scene4.from);
   const s5From = fAt(PART6_SCENES.scene5.from);
+  const s6From = fAt(PART6_SCENES.scene6.from);
 
   const s1Dur = Math.max(1, s2From - s1From);
   const s2Dur = Math.max(1, s3From - s2From);
   const s3Dur = Math.max(1, s4From - s3From);
   const s4Dur = Math.max(1, s5From - s4From);
-  const s5Dur = Math.max(1, durationInFrames - s5From);
+  const s5Dur = Math.max(1, s6From - s5From);
+  const s6Dur = Math.max(1, durationInFrames - s6From);
 
   const activeCaption = PART6_CAPTIONS.find((seg) => {
     const start = fAt(seg.startFrame);
@@ -68,7 +71,7 @@ export const SaamneWalaPart6PureRemotion: React.FC<
       {/* Audio Track */}
       <Audio src={resolvedAudio} volume={1} />
 
-      {/* Full-Screen 9:16 Scenes (Zero Letterbox Bars) */}
+      {/* 6 Dynamic Multi-Angle, Multi-Location Scenes */}
       <Sequence durationInFrames={s1Dur}>
         <Part6Scene1Hook durationInFrames={s1Dur} />
       </Sequence>
@@ -82,18 +85,22 @@ export const SaamneWalaPart6PureRemotion: React.FC<
       </Sequence>
 
       <Sequence from={s4From} durationInFrames={s4Dur}>
-        <Part6Scene4Questions durationInFrames={s4Dur} />
+        <Part6Scene4Question1 durationInFrames={s4Dur} />
       </Sequence>
 
       <Sequence from={s5From} durationInFrames={s5Dur}>
-        <Part6Scene5Outro durationInFrames={s5Dur} />
+        <Part6Scene5Question2 durationInFrames={s5Dur} />
       </Sequence>
 
-      {/* Subtle Semi-Transparent @shopsignalai Pill Watermark (Top-Left Safe Zone) */}
+      <Sequence from={s6From} durationInFrames={s6Dur}>
+        <Part6Scene6Outro durationInFrames={s6Dur} />
+      </Sequence>
+
+      {/* Subtle Semi-Transparent @shopsignalai Pill Watermark (top: 250px, left: 60px) */}
       <div
         style={{
           position: "absolute",
-          top: 260,
+          top: 250,
           left: 60,
           backgroundColor: "rgba(15, 23, 42, 0.56)",
           backdropFilter: "blur(8px)",
@@ -112,7 +119,7 @@ export const SaamneWalaPart6PureRemotion: React.FC<
         @shopsignalai
       </div>
 
-      {/* Chunky Word-by-Word Outlined Captions at bottom: 390px */}
+      {/* Chunky Word-by-Word Outlined Captions at bottom: 375px */}
       {activeCaption ? (
         <ChunkyReelCaptions
           words={activeCaption.words}

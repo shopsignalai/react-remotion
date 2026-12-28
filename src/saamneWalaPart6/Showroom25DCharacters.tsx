@@ -404,6 +404,7 @@ type SmartCustomer25DProps = {
   expression?: Customer25DExpression;
   isTalking?: boolean;
   holdingPhone?: boolean;
+  rivalAdPhone?: boolean;
   nod?: boolean;
 };
 
@@ -418,6 +419,7 @@ export const SmartCustomer25D: React.FC<SmartCustomer25DProps> = ({
   expression = "bargaining",
   isTalking = false,
   holdingPhone = true,
+  rivalAdPhone = false,
   nod = false,
 }) => {
   const frame = useCurrentFrame();
@@ -603,16 +605,32 @@ export const SmartCustomer25D: React.FC<SmartCustomer25DProps> = ({
               strokeLinecap="round"
             />
             {/* Sleek Smartphone Cradled Behind Fingers & Palm */}
-            <g transform="translate(320 388) rotate(-8 32 54)">
-              <rect x="0" y="0" width="64" height="108" rx="14" fill="#0F172A" stroke={INK} strokeWidth="3.8" />
-              <rect x="6" y="8" width="52" height="90" rx="8" fill="#E0F2FE" />
-              <rect x="12" y="18" width="40" height="22" rx="5" fill="#EF4444" />
-              <rect x="12" y="48" width="40" height="11" rx="3" fill="#94A3B8" />
-              <rect x="12" y="66" width="28" height="11" rx="3" fill="#94A3B8" />
+            <g transform="translate(314 374) rotate(-8 38 64)">
+              <rect x="0" y="0" width="76" height="128" rx="16" fill="#0F172A" stroke={INK} strokeWidth="4" />
+              <rect x="7" y="9" width="62" height="108" rx="9" fill={rivalAdPhone ? "#FEF2F2" : "#E0F2FE"} />
+              {rivalAdPhone ? (
+                <>
+                  <rect x="12" y="16" width="52" height="36" rx="7" fill="#EF4444" />
+                  <text x="38" y="39" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="900" fontFamily="sans-serif">
+                    ₹500
+                  </text>
+                  <rect x="12" y="58" width="52" height="22" rx="5" fill="#DC2626" />
+                  <text x="38" y="73" textAnchor="middle" fill="#FEF08A" fontSize="11.5" fontWeight="900" fontFamily="sans-serif">
+                    SASTA
+                  </text>
+                  <rect x="16" y="88" width="44" height="8" rx="3" fill="#CBD5E1" />
+                </>
+              ) : (
+                <>
+                  <rect x="14" y="20" width="48" height="24" rx="5" fill="#EF4444" />
+                  <rect x="14" y="54" width="48" height="12" rx="3" fill="#94A3B8" />
+                  <rect x="14" y="74" width="32" height="12" rx="3" fill="#94A3B8" />
+                </>
+              )}
             </g>
-            {/* Hand & Fingers Wrapping Around Smartphone Edge */}
-            <circle cx="352" cy="486" r="21" fill={SKIN_BASE} stroke={INK} strokeWidth={STROKE} />
-            <rect x="330" y="446" width="16" height="28" rx="8" fill={SKIN_BASE} stroke={INK} strokeWidth="3" />
+            {/* Hand & Thumb Gripping Lower Bezel Without Covering "SASTA" */}
+            <circle cx="352" cy="494" r="21" fill={SKIN_BASE} stroke={INK} strokeWidth={STROKE} />
+            <rect x="334" y="470" width="15" height="24" rx="7.5" fill={SKIN_BASE} stroke={INK} strokeWidth="3" />
           </g>
         ) : (
           <g>

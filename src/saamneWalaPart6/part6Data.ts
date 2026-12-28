@@ -3,11 +3,12 @@ export const PART6_FPS = 30;
 export const PART6_DURATION = 1396;
 
 export const PART6_SCENES = {
-  scene1: { from: 0, durationInFrames: 110 }, // 0.00s - 3.67s: Direct Hook
-  scene2: { from: 110, durationInFrames: 243 }, // 3.67s - 11.77s: The Two Mistakes
-  scene3: { from: 353, durationInFrames: 158 }, // 11.77s - 17.03s: Smart Shift (Re-hook)
-  scene4: { from: 511, durationInFrames: 607 }, // 17.03s - 37.27s: The 2-Question Psychology
-  scene5: { from: 1118, durationInFrames: 278 }, // 37.27s - 46.52s: Share Trigger + SCRIPT Magnet
+  scene1: { from: 0, durationInFrames: 110 }, // 0.00s - 3.67s: Close-Up Customer & Rival Shop
+  scene2: { from: 110, durationInFrames: 243 }, // 3.67s - 11.77s: Graphic Cut-Away (No Characters)
+  scene3: { from: 353, durationInFrames: 158 }, // 11.77s - 17.03s: OTS Hero Shot Salesman
+  scene4: { from: 511, durationInFrames: 253 }, // 17.03s - 25.47s: Q1 Diagonal Split-Panel Cut
+  scene5: { from: 764, durationInFrames: 354 }, // 25.47s - 37.27s: Q2 Checkout Zone + Smile Close-Up
+  scene6: { from: 1118, durationInFrames: 278 }, // 37.27s - 46.52s: Studio End-Card Share + SCRIPT
 } as const;
 
 export type Part6CaptionSegment = {

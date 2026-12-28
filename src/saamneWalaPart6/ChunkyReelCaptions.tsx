@@ -50,7 +50,7 @@ export const ChunkyReelCaptions: React.FC<ChunkyReelCaptionsProps> = ({
     <div
       style={{
         position: "absolute",
-        bottom: 255,
+        bottom: 375,
         left: 64,
         right: 90,
         display: "flex",
