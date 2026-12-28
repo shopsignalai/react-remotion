@@ -64,7 +64,7 @@ export const SaamneWalaPart6PureRemotion: React.FC<
   return (
     <AbsoluteFill
       style={{
-        backgroundColor: "#F8FAFC",
+        backgroundColor: "#0F172A",
         overflow: "hidden",
       }}
     >

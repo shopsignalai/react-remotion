@@ -15,9 +15,11 @@ type Showroom25DBackdropProps = {
 };
 
 /**
- * Full-Bleed 1080x1920 Realistic Bright Indian Electronics & Mobile Showroom
- * Background & Lighting Layers ONLY (strictly below characters).
- * Uses React.useId() for every gradient ID so multi-scene mounting never breaks fills.
+ * Rich, Warm Full-Bleed Indian Electronics & Mobile Showroom Backdrop
+ * - Acoustic wood slats (#5C3A21 / #8B5A2B)
+ * - Deep teal/slate architectural panels (#1E3A4C / #0F4C5C)
+ * - Soft cream-beige upper fascia (#E6D5C3 — zero stark white)
+ * - Warm golden recessed ceiling spotlights (#FDE68A) + subtle ambient edge vignette
  */
 export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
   panX = 0,
@@ -31,20 +33,19 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
   const midX = panX * 0.85;
 
   const glareX = interpolate((frame % 110) / 110, [0, 1], [-180, 1280]);
-  const spotShimmer = 0.25 + Math.sin(frame * 0.08) * 0.035;
-  const sunburstAngle = (frame * 0.45) % 360;
+  const spotShimmer = 0.28 + Math.sin(frame * 0.08) * 0.04;
 
   return (
     <div
       style={{
         position: "absolute",
         inset: 0,
-        backgroundColor: "#F8FAFC",
+        backgroundColor: "#1E3A4C",
         overflow: "hidden",
         zIndex: 0,
       }}
     >
-      {/* ─── FAR LAYER: Daytime Storefront Glass Doors & Acoustic Wood Slat Walls ─── */}
+      {/* ─── FAR LAYER: Deep Teal Walls, Warm Wood Slats & Storefront Glass ─── */}
       <svg
         width="1260"
         height="1920"
@@ -56,32 +57,36 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
         }}
       >
         <defs>
-          <linearGradient id={`${uid}-daySkyWall`} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#E2E8F0" />
-            <stop offset="45%" stopColor="#F1F5F9" />
-            <stop offset="100%" stopColor="#CBD5E1" />
+          <linearGradient id={`${uid}-tealWall`} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#1E3A4C" />
+            <stop offset="55%" stopColor="#0F4C5C" />
+            <stop offset="100%" stopColor="#162A38" />
           </linearGradient>
-          <linearGradient id={`${uid}-sunlitDoorGrad`} x1="0" y1="0" x2="0.4" y2="1">
-            <stop offset="0%" stopColor="#FEF9C3" />
-            <stop offset="38%" stopColor="#E0F2FE" />
-            <stop offset="100%" stopColor="#BAE6FD" />
+          <linearGradient id={`${uid}-warmBeigeDoor`} x1="0" y1="0" x2="0.4" y2="1">
+            <stop offset="0%" stopColor="#E6D5C3" />
+            <stop offset="45%" stopColor="#C8B6A2" />
+            <stop offset="100%" stopColor="#8E7F70" />
           </linearGradient>
           <linearGradient id={`${uid}-woodSlatGrad`} x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#B47B48" />
-            <stop offset="50%" stopColor="#C8915E" />
-            <stop offset="100%" stopColor="#9A6334" />
+            <stop offset="0%" stopColor="#5C3A21" />
+            <stop offset="50%" stopColor="#8B5A2B" />
+            <stop offset="100%" stopColor="#4A2E1A" />
           </linearGradient>
           <linearGradient id={`${uid}-ceilingGrad`} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#1E293B" />
-            <stop offset="100%" stopColor="#334155" />
+            <stop offset="0%" stopColor="#0F172A" />
+            <stop offset="100%" stopColor="#1E293B" />
           </linearGradient>
         </defs>
 
-        <rect x="0" y="0" width="1260" height="1560" fill={`url(#${uid}-daySkyWall)`} />
-        <rect x="0" y="0" width="1260" height="150" fill={`url(#${uid}-ceilingGrad)`} />
-        <rect x="0" y="144" width="1260" height="8" fill="#FDE68A" opacity="0.8" />
+        {/* Rich Deep Teal Showroom Wall */}
+        <rect x="0" y="0" width="1260" height="1560" fill={`url(#${uid}-tealWall)`} />
 
-        {/* Left Sunlit Glass Storefront Entrance */}
+        {/* Architectural Ceiling Fascia + Warm Cream-Beige Soffit */}
+        <rect x="0" y="0" width="1260" height="145" fill={`url(#${uid}-ceilingGrad)`} />
+        <rect x="0" y="145" width="1260" height="44" fill="#E6D5C3" opacity="0.22" />
+        <rect x="0" y="144" width="1260" height="7" fill="#FDE68A" opacity="0.75" />
+
+        {/* Left Bronze-Framed Glass Storefront Entrance (Warm Sunset Street Tone) */}
         <g transform="translate(50 220)">
           <rect
             x="0"
@@ -89,21 +94,21 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
             width="360"
             height="1280"
             rx="10"
-            fill={`url(#${uid}-sunlitDoorGrad)`}
-            stroke="#475569"
-            strokeWidth="8"
+            fill={`url(#${uid}-warmBeigeDoor)`}
+            stroke="#3B2414"
+            strokeWidth="10"
           />
-          <circle cx="110" cy="480" r="85" fill="#FDE68A" opacity="0.45" />
-          <circle cx="255" cy="610" r="110" fill="#FFFFFF" opacity="0.55" />
-          <ellipse cx="180" cy="960" rx="160" ry="120" fill="#BAE6FD" opacity="0.65" />
-          <line x1="180" y1="0" x2="180" y2="1280" stroke="#475569" strokeWidth="6" />
+          <circle cx="110" cy="480" r="85" fill="#FDE68A" opacity="0.38" />
+          <circle cx="255" cy="610" r="110" fill="#F59E0B" opacity="0.22" />
+          <ellipse cx="180" cy="960" rx="160" ry="120" fill="#5C3A21" opacity="0.22" />
+          <line x1="180" y1="0" x2="180" y2="1280" stroke="#3B2414" strokeWidth="7" />
           <rect x="150" y="760" width="10" height="180" rx="5" fill="#D97706" />
           <rect x="200" y="760" width="10" height="180" rx="5" fill="#D97706" />
-          <polygon points="20,0 130,0 40,1280 -20,1280" fill="#FFFFFF" opacity="0.34" />
+          <polygon points="20,0 130,0 40,1280 -20,1280" fill="#FDE68A" opacity="0.18" />
         </g>
 
-        {/* Acoustic Warm Wood Slat Feature Wall */}
-        <rect x="450" y="190" width="750" height="1320" rx="14" fill="#2B211B" />
+        {/* Warm Acoustic Wood Slat Feature Wall */}
+        <rect x="450" y="190" width="750" height="1320" rx="14" fill="#2A180D" />
         {Array.from({ length: 24 }).map((_, i) => (
           <rect
             key={i}
@@ -113,12 +118,11 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
             height="1290"
             rx="3"
             fill={`url(#${uid}-woodSlatGrad)`}
-            opacity="0.92"
           />
         ))}
       </svg>
 
-      {/* ─── MID LAYER: Smart TVs, Illuminated Smartphone Shelves & Spotlights ─── */}
+      {/* ─── MID LAYER: Smart TVs, Amber LED Smartphone Shelves & Spotlights ─── */}
       <svg
         width="1260"
         height="1920"
@@ -132,28 +136,28 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
         <defs>
           <linearGradient id={`${uid}-tvScreenGrad`} x1="0" y1="0" x2="1" y2="1">
             <stop offset="0%" stopColor="#1D4ED8" />
-            <stop offset="50%" stopColor="#0EA5E9" />
-            <stop offset="100%" stopColor="#312E81" />
+            <stop offset="50%" stopColor="#0284C7" />
+            <stop offset="100%" stopColor="#1E1B4B" />
           </linearGradient>
           <linearGradient id={`${uid}-shelfGlowGrad`} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.45" />
-            <stop offset="100%" stopColor="#38BDF8" stopOpacity="0" />
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.45" />
+            <stop offset="100%" stopColor="#FDE68A" stopOpacity="0" />
           </linearGradient>
           <linearGradient id={`${uid}-spotConeWarm`} x1="0.5" y1="0" x2="0.5" y2="1">
-            <stop offset="0%" stopColor="#FEF08A" stopOpacity="0.58" />
-            <stop offset="100%" stopColor="#FEF08A" stopOpacity="0" />
+            <stop offset="0%" stopColor="#FDE68A" stopOpacity="0.62" />
+            <stop offset="100%" stopColor="#FDE68A" stopOpacity="0" />
           </linearGradient>
         </defs>
 
         {/* Illuminated Smart TV Wall Mount Display */}
         <g transform="translate(505 300)">
-          <rect x="-12" y="-12" width="624" height="334" rx="20" fill="#0F172A" opacity="0.35" />
-          <rect x="0" y="0" width="600" height="310" rx="14" fill="#0F172A" stroke="#475569" strokeWidth="5" />
+          <rect x="-12" y="-12" width="624" height="334" rx="20" fill="#0F172A" opacity="0.5" />
+          <rect x="0" y="0" width="600" height="310" rx="14" fill="#0F172A" stroke="#334155" strokeWidth="5" />
           <rect x="14" y="14" width="572" height="282" rx="8" fill={`url(#${uid}-tvScreenGrad)`} />
           <path
             d="M14 210 Q180 120 340 195 T586 150 L586 296 L14 296 Z"
             fill="#38BDF8"
-            opacity="0.32"
+            opacity="0.28"
           />
           <text
             x="300"
@@ -164,24 +168,24 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
             fontWeight="900"
             letterSpacing="6"
             fontFamily="sans-serif"
-            opacity="0.88"
+            opacity="0.92"
           >
             4K QLED PRO
           </text>
         </g>
 
-        {/* Illuminated Smartphone & Box Display Shelves */}
+        {/* Illuminated Warm Oak Smartphone & Box Display Shelves */}
         {[695, 920].map((sy, idx) => (
           <g key={idx}>
             <rect x="495" y={sy - 6} width="630" height="58" fill={`url(#${uid}-shelfGlowGrad)`} />
-            <rect x="495" y={sy - 6} width="630" height="5" rx="2" fill="#7DD3FC" />
+            <rect x="495" y={sy - 6} width="630" height="5" rx="2" fill="#FDE68A" />
             <rect
               x="485"
               y={sy + 128}
               width="650"
               height="20"
               rx="6"
-              fill="#F8FAFC"
+              fill="#C8BEB2"
               stroke="#1E293B"
               strokeWidth="3.5"
             />
@@ -193,7 +197,7 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
             <g key={p} transform={`translate(${p * 142} 0)`}>
               <rect x="0" y="14" width="56" height="94" rx="10" fill="#0F172A" stroke="#1E293B" strokeWidth="3" />
               <rect x="5" y="20" width="46" height="82" rx="6" fill={p % 2 === 0 ? "#38BDF8" : "#F59E0B"} />
-              <rect x="68" y="34" width="48" height="74" rx="6" fill="#FFFFFF" stroke="#1E293B" strokeWidth="3" />
+              <rect x="68" y="34" width="48" height="74" rx="6" fill="#E6D5C3" stroke="#1E293B" strokeWidth="3" />
               <rect x="76" y="46" width="32" height="14" rx="3" fill={p % 2 === 0 ? "#2563EB" : "#16A34A"} />
             </g>
           ))}
@@ -209,18 +213,18 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
           ))}
         </g>
 
-        {/* Diagonal Glass Glare Sweep */}
+        {/* Soft Glass Glare Sweep */}
         <polygon
           points={`${glareX},150 ${glareX + 110},150 ${glareX - 240},1520 ${glareX - 350},1520`}
-          fill="#FFFFFF"
-          opacity="0.14"
+          fill="#FDE68A"
+          opacity="0.1"
         />
 
-        {/* Warm Ceiling Spotlights */}
+        {/* Warm Recessed Ceiling Spotlights */}
         {[280, 630, 960].map((lx, i) => (
           <g key={i}>
             <rect x={lx - 24} y="148" width="48" height="26" rx="8" fill="#0F172A" />
-            <ellipse cx={lx} cy="174" rx="16" ry="5" fill="#FEF08A" />
+            <ellipse cx={lx} cy="174" rx="16" ry="5" fill="#FDE68A" />
             <polygon
               points={`${lx - 18},174 ${lx + 18},174 ${lx + 240},1520 ${lx - 240},1520`}
               fill={`url(#${uid}-spotConeWarm)`}
@@ -230,25 +234,16 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
         ))}
       </svg>
 
-      {/* Scene 5 Spinning Golden Sunburst Behind Characters */}
-      {mood === "sunburst" && (
-        <div
-          style={{
-            position: "absolute",
-            left: "50%",
-            top: 980,
-            width: 1900,
-            height: 1900,
-            marginLeft: -950,
-            marginTop: -950,
-            transform: `rotate(${sunburstAngle}deg)`,
-            background:
-              "repeating-conic-gradient(from 0deg, rgba(251, 191, 36, 0.22) 0deg 12deg, rgba(254, 249, 195, 0.04) 12deg 24deg)",
-            borderRadius: "50%",
-            pointerEvents: "none",
-          }}
-        />
-      )}
+      {/* Subtle Ambient Edge Vignette (Always Active for Depth Without Glare) */}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          background:
+            "radial-gradient(circle at 50% 45%, transparent 45%, rgba(15, 23, 42, 0.42) 100%)",
+          pointerEvents: "none",
+        }}
+      />
 
       {/* Scene Mood Overlays Applied Strictly to Background Layer Only */}
       {mood === "tension" && (
@@ -257,7 +252,7 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
             position: "absolute",
             inset: 0,
             background:
-              "radial-gradient(circle at 50% 48%, rgba(220, 38, 38, 0.06) 30%, rgba(220, 38, 38, 0.34) 100%)",
+              "radial-gradient(circle at 50% 48%, rgba(220, 38, 38, 0.12) 25%, rgba(15, 23, 42, 0.55) 100%)",
             pointerEvents: "none",
           }}
         />
@@ -268,7 +263,7 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
           style={{
             position: "absolute",
             inset: 0,
-            background: `radial-gradient(circle at ${spotlightX}px 960px, rgba(251, 191, 36, 0.16) 0%, rgba(15, 23, 42, 0.72) 34%, rgba(9, 13, 22, 0.88) 100%)`,
+            background: `radial-gradient(circle at ${spotlightX}px 960px, rgba(253, 230, 138, 0.18) 0%, rgba(15, 23, 42, 0.72) 36%, rgba(9, 13, 22, 0.88) 100%)`,
             pointerEvents: "none",
           }}
         />
@@ -280,7 +275,7 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
             position: "absolute",
             inset: 0,
             background:
-              "radial-gradient(circle at 55% 46%, rgba(16, 185, 129, 0.16) 0%, rgba(251, 191, 36, 0.12) 55%, transparent 100%)",
+              "radial-gradient(circle at 55% 46%, rgba(16, 185, 129, 0.2) 0%, rgba(251, 191, 36, 0.14) 55%, transparent 100%)",
             pointerEvents: "none",
           }}
         />
@@ -290,8 +285,8 @@ export const Showroom25DBackdrop: React.FC<Showroom25DBackdropProps> = ({
 };
 
 /**
- * Foreground Marble Counter Layer (Bottom 22% = 422px)
- * Mounted at zIndex 18 IN FRONT OF waist-up characters so they stand cleanly behind it.
+ * Rich Polished Warm Marble & Dark Granite Foreground Counter (Bottom 22% = 422px)
+ * Top lip: Warm Stone Marble (#C8BEB2) | Front panel: Dark Polished Granite (#334155 -> #1E293B)
  */
 export const ForegroundMarbleCounter: React.FC<{ panX?: number }> = ({
   panX = 0,
@@ -319,45 +314,32 @@ export const ForegroundMarbleCounter: React.FC<{ panX?: number }> = ({
         style={{ width: "100%", height: "100%", display: "block" }}
       >
         <defs>
-          <linearGradient id={`${uid}-marbleTopGrad`} x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#F8FAFC" />
-            <stop offset="48%" stopColor="#FFFFFF" />
-            <stop offset="100%" stopColor="#E2E8F0" />
+          <linearGradient id={`${uid}-warmMarbleTop`} x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stopColor="#B8ADA0" />
+            <stop offset="48%" stopColor="#C8BEB2" />
+            <stop offset="100%" stopColor="#A69B8E" />
           </linearGradient>
-          <linearGradient id={`${uid}-marbleFrontGrad`} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#CBD5E1" />
-            <stop offset="22%" stopColor="#E2E8F0" />
-            <stop offset="100%" stopColor="#94A3B8" />
+          <linearGradient id={`${uid}-graniteFront`} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#334155" />
+            <stop offset="35%" stopColor="#1E293B" />
+            <stop offset="100%" stopColor="#0F172A" />
           </linearGradient>
         </defs>
 
-        {/* Counter Top Lip */}
-        <rect
-          x="0"
-          y="0"
-          width="1200"
-          height="42"
-          fill={`url(#${uid}-marbleTopGrad)`}
-          stroke="#111827"
-          strokeWidth="4.5"
-        />
-        <rect x="40" y="10" width="1120" height="8" rx="4" fill="#FFFFFF" opacity="0.8" />
-        <path d="M120 18 Q280 8 420 26" stroke="#CBD5E1" strokeWidth="2.5" fill="none" />
-        <path d="M720 24 Q890 10 1060 22" stroke="#CBD5E1" strokeWidth="2.5" fill="none" />
+        {/* Soft Cast Shadow Above Counter Lip */}
+        <rect x="0" y="0" width="1200" height="44" fill={`url(#${uid}-warmMarbleTop)`} stroke="#111827" strokeWidth="4.5" />
+        {/* Warm Specular Highlight Along Marble Edge */}
+        <rect x="30" y="9" width="1140" height="7" rx="3.5" fill="#E6D5C3" opacity="0.65" />
+        <path d="M120 18 Q280 9 420 26" stroke="#8C8073" strokeWidth="2.5" fill="none" opacity="0.55" />
+        <path d="M720 24 Q890 10 1060 22" stroke="#8C8073" strokeWidth="2.5" fill="none" opacity="0.55" />
 
-        {/* Counter Front Face */}
-        <rect
-          x="0"
-          y="42"
-          width="1200"
-          height="380"
-          fill={`url(#${uid}-marbleFrontGrad)`}
-          stroke="#111827"
-          strokeWidth="4.5"
-        />
-        <rect x="0" y="56" width="1200" height="10" fill="#D97706" opacity="0.85" />
-        <polygon points="180,66 360,66 280,422 100,422" fill="#FFFFFF" opacity="0.16" />
-        <polygon points="790,66 930,66 860,422 720,422" fill="#FFFFFF" opacity="0.12" />
+        {/* Rich Dark Granite Front Panel */}
+        <rect x="0" y="44" width="1200" height="378" fill={`url(#${uid}-graniteFront)`} stroke="#111827" strokeWidth="4.5" />
+        {/* Brushed Amber/Brass Inlay Strip */}
+        <rect x="0" y="56" width="1200" height="8" fill="#D97706" opacity="0.9" />
+        {/* Subtle Specular Reflections on Polished Granite */}
+        <polygon points="180,64 350,64 270,422 100,422" fill="#FDE68A" opacity="0.06" />
+        <polygon points="790,64 930,64 860,422 720,422" fill="#94A3B8" opacity="0.08" />
       </svg>
     </div>
   );

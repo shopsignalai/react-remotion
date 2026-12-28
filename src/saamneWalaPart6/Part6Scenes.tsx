@@ -7,6 +7,7 @@ import {
   EditorialMistakesBackdrop,
   RivalStreetWindowBackdrop,
   SideAngleCounterBackdrop,
+  SplitPanelCounterBackdrop,
   StudioSunburstEndBackdrop,
 } from "./Part6MultiLocations";
 import {
@@ -456,30 +457,17 @@ export const Part6Scene4Question1: React.FC<{ durationInFrames: number }> = ({
         </div>
       </div>
 
-      {/* Bottom-Right Diagonal Panel: Crisp Emerald/Sky Backdrop + Tightly Framed Customer */}
+      {/* Bottom-Right Diagonal Panel: Rich Side-Angle Showroom Counter & Glowing Shelves */}
       <div
         style={{
           position: "absolute",
           inset: 0,
           clipPath: "polygon(0 58%, 100% 42%, 100% 100%, 0 100%)",
-          background: "linear-gradient(155deg, #EFF6FF 0%, #DBEAFE 55%, #E0F2FE 100%)",
           overflow: "hidden",
           zIndex: 2,
         }}
       >
-        {/* Subtle Counter Horizon Floor Band Keeping Bottom Captions Clean */}
-        <div
-          style={{
-            position: "absolute",
-            bottom: 0,
-            left: 0,
-            right: 0,
-            height: 410,
-            background: "linear-gradient(180deg, #F8FAFC 0%, #CBD5E1 100%)",
-            borderTop: "5px solid #111827",
-            zIndex: 18,
-          }}
-        />
+        <SplitPanelCounterBackdrop />
 
         <div style={{ position: "absolute", right: 32, bottom: 375, zIndex: 12, opacity: 1 }}>
           <SmartCustomer25D
@@ -490,6 +478,8 @@ export const Part6Scene4Question1: React.FC<{ durationInFrames: number }> = ({
             nod={frame >= haanDelay}
           />
         </div>
+
+        <ForegroundMarbleCounter panX={-12} />
       </div>
 
       {/* Crisp Diagonal Split Divider Line */}
@@ -701,8 +691,8 @@ export const Part6Scene6Outro: React.FC<{ durationInFrames: number }> = ({
       <StudioSunburstEndBackdrop />
       <CartoonSparkles startFrame={14} />
 
-      {/* Salesman Giving Confident Thumbs-Up in Bottom-Right Corner */}
-      <div style={{ position: "absolute", right: 20, bottom: 392, zIndex: 14, opacity: 1 }}>
+      {/* Salesman Giving Confident Thumbs-Up Behind Rich Granite Counter */}
+      <div style={{ position: "absolute", right: 20, bottom: 382, zIndex: 14, opacity: 1 }}>
         <ProSalesman25D
           height={700}
           pose="thumbsUp"
@@ -710,6 +700,8 @@ export const Part6Scene6Outro: React.FC<{ durationInFrames: number }> = ({
           isTalking={false}
         />
       </div>
+
+      <ForegroundMarbleCounter panX={0} />
 
       {/* Top Bouncing Share Pill */}
       <div
