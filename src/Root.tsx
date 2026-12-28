@@ -65,6 +65,10 @@ import {
   DiscountPart5Reel,
   type DiscountPart5ReelProps,
 } from "./DiscountPart5Reel";
+import {
+  DiscountPart5V2Reel,
+  type DiscountPart5V2ReelProps,
+} from "./DiscountPart5V2Reel";
 import { DEFAULT_TIMELINE } from "./data/timeline";
 import { STORY_DURATION } from "./story/storyData";
 import { SHORT_STORY_DURATION } from "./story/storyShortData";
@@ -75,6 +79,7 @@ import { BAS_DEKH_DURATION } from "./basDekhReel/basDekhData";
 import { ONLINE_PART3_DURATION } from "./onlinePart3Reel/onlinePart3Data";
 import { FAMILY_PART4_DURATION } from "./familyPart4Reel/familyPart4Data";
 import { DISCOUNT_PART5_DURATION } from "./discountPart5Reel/discountPart5Data";
+import { DISCOUNT_PART5_V2_DURATION } from "./discountPart5Reel/discountPart5V2Data";
 import {
   AUDIO_SKIT_DURATION,
 } from "./skit/skitData";
@@ -411,6 +416,26 @@ const calculateDiscountPart5Metadata: CalculateMetadataFunction<
   }
 };
 
+const calculateDiscountPart5V2Metadata: CalculateMetadataFunction<
+  DiscountPart5V2ReelProps
+> = async ({ props, abortSignal }) => {
+  const audioPath = props.audioFile || "audio/discount-part5-v2.mp3";
+
+  try {
+    const durationInSeconds = await getAudioDurationInSeconds(
+      staticFile(audioPath),
+      abortSignal,
+    );
+    return {
+      durationInFrames: Math.max(1, Math.ceil(durationInSeconds * FPS)),
+    };
+  } catch {
+    return {
+      durationInFrames: DISCOUNT_PART5_V2_DURATION,
+    };
+  }
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -592,6 +617,18 @@ export const RemotionRoot: React.FC = () => {
         calculateMetadata={calculateDiscountPart5Metadata}
         defaultProps={{
           audioFile: "audio/discount-part5.mp3",
+        }}
+      />
+      <Composition
+        id="DiscountPart5V2Reel"
+        component={DiscountPart5V2Reel}
+        durationInFrames={DISCOUNT_PART5_V2_DURATION}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        calculateMetadata={calculateDiscountPart5V2Metadata}
+        defaultProps={{
+          audioFile: "audio/discount-part5-v2.mp3",
         }}
       />
     </>

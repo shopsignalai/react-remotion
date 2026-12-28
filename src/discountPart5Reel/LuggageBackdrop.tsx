@@ -1,12 +1,17 @@
 import React from "react";
 import { useCurrentFrame } from "remotion";
 
-export type LuggageMood = "warmBoutique" | "priceDropTension" | "valueGolden";
+export type LuggageMood =
+  | "warmBoutique"
+  | "priceDropTension"
+  | "valueGolden"
+  | "spotlightFreeze";
 
 type LuggageBackdropProps = {
   panX?: number;
   panY?: number;
   mood?: LuggageMood;
+  spotlightX?: number;
 };
 
 /**
@@ -23,6 +28,7 @@ export const LuggageBackdrop: React.FC<LuggageBackdropProps> = ({
   panX = 0,
   panY = 0,
   mood = "warmBoutique",
+  spotlightX = 540,
 }) => {
   const frame = useCurrentFrame();
 
@@ -352,6 +358,17 @@ export const LuggageBackdrop: React.FC<LuggageBackdropProps> = ({
             inset: 0,
             background:
               "radial-gradient(circle at 52% 45%, rgba(251, 191, 36, 0.18) 0%, rgba(16, 185, 129, 0.08) 58%, transparent 100%)",
+            pointerEvents: "none",
+          }}
+        />
+      )}
+
+      {mood === "spotlightFreeze" && (
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            background: `radial-gradient(circle at ${spotlightX}px 590px, rgba(245, 158, 11, 0.12) 0%, rgba(12, 15, 22, 0.84) 36%, rgba(8, 10, 15, 0.94) 100%)`,
             pointerEvents: "none",
           }}
         />
