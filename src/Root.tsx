@@ -85,6 +85,10 @@ import {
   EmiVsDiscountZeroFreezeV3,
   type EmiVsDiscountZeroFreezeV3Props,
 } from "./EmiVsDiscountZeroFreezeV3";
+import {
+  ExchangeValueShockV2,
+  type ExchangeValueShockV2Props,
+} from "./ExchangeValueShockV2";
 import { DEFAULT_TIMELINE } from "./data/timeline";
 import { STORY_DURATION } from "./story/storyData";
 import { SHORT_STORY_DURATION } from "./story/storyShortData";
@@ -100,6 +104,10 @@ import { PART6_DURATION } from "./saamneWalaPart6/part6Data";
 import { PART7_DURATION } from "./mangolpuriPart7/part7Data";
 import { EMI_V2_DURATION } from "./emiVsDiscountV2/emiV2Data";
 import { EMI_V3_DURATION } from "./emiVsDiscountV3/emiV3Data";
+import {
+  EXCHANGE_V2_DURATION,
+  EXCHANGE_V2_FPS,
+} from "./exchangeValueShockV2/exchangeV2Data";
 import {
   AUDIO_SKIT_DURATION,
 } from "./skit/skitData";
@@ -536,6 +544,29 @@ const calculateEmiV3Metadata: CalculateMetadataFunction<
   }
 };
 
+const calculateExchangeV2Metadata: CalculateMetadataFunction<
+  ExchangeValueShockV2Props
+> = async ({ props, abortSignal }) => {
+  const audioPath = props.audioFile || "audio/exchange-value-shock.mp3";
+
+  try {
+    const durationInSeconds = await getAudioDurationInSeconds(
+      staticFile(audioPath),
+      abortSignal,
+    );
+    return {
+      durationInFrames: Math.max(
+        1,
+        Math.ceil(durationInSeconds * EXCHANGE_V2_FPS),
+      ),
+    };
+  } catch {
+    return {
+      durationInFrames: EXCHANGE_V2_DURATION,
+    };
+  }
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -777,6 +808,18 @@ export const RemotionRoot: React.FC = () => {
         calculateMetadata={calculateEmiV3Metadata}
         defaultProps={{
           audioFile: "audio/emi-vs-discount-viral-v2.mp3",
+        }}
+      />
+      <Composition
+        id="ExchangeValueShockV2"
+        component={ExchangeValueShockV2}
+        durationInFrames={EXCHANGE_V2_DURATION}
+        fps={EXCHANGE_V2_FPS}
+        width={1080}
+        height={1920}
+        calculateMetadata={calculateExchangeV2Metadata}
+        defaultProps={{
+          audioFile: "audio/exchange-value-shock.mp3",
         }}
       />
     </>

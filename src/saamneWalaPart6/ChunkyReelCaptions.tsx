@@ -8,6 +8,7 @@ type ChunkyReelCaptionsProps = {
   startFrame: number;
   endFrame: number;
   activeScale?: number;
+  strokeColor?: string;
 };
 
 /**
@@ -21,6 +22,7 @@ export const ChunkyReelCaptions: React.FC<ChunkyReelCaptionsProps> = ({
   startFrame,
   endFrame,
   activeScale = 1.12,
+  strokeColor = "#0F172A",
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -100,10 +102,9 @@ export const ChunkyReelCaptions: React.FC<ChunkyReelCaptionsProps> = ({
                 fontWeight: 900,
                 lineHeight: 1.2,
                 color: isActive ? "#FFD43B" : "#FFFFFF",
-                WebkitTextStroke: "9px #0F172A",
+                WebkitTextStroke: `9px ${strokeColor}`,
                 paintOrder: "stroke fill",
-                textShadow:
-                  "0 6px 0 #0F172A, 0 12px 24px rgba(15, 23, 42, 0.55)",
+                textShadow: `0 6px 0 ${strokeColor}, 0 12px 24px rgba(2, 6, 23, 0.55)`,
                 transform: `scale(${scale})`,
                 transformOrigin: "center center",
                 display: "inline-block",
