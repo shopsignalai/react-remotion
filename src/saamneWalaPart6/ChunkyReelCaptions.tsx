@@ -7,6 +7,7 @@ type ChunkyReelCaptionsProps = {
   words: string[];
   startFrame: number;
   endFrame: number;
+  activeScale?: number;
 };
 
 /**
@@ -19,6 +20,7 @@ export const ChunkyReelCaptions: React.FC<ChunkyReelCaptionsProps> = ({
   words,
   startFrame,
   endFrame,
+  activeScale = 1.12,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -87,7 +89,7 @@ export const ChunkyReelCaptions: React.FC<ChunkyReelCaptionsProps> = ({
               })
             : 0;
 
-          const scale = isActive ? interpolate(activePop, [0, 1], [1.0, 1.12]) : 1;
+          const scale = isActive ? interpolate(activePop, [0, 1], [1.0, activeScale]) : 1;
 
           return (
             <span

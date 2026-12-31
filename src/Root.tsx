@@ -73,6 +73,18 @@ import {
   SaamneWalaPart6PureRemotion,
   type SaamneWalaPart6PureRemotionProps,
 } from "./SaamneWalaPart6PureRemotion";
+import {
+  MangolpuriStockPart7SyncedReel,
+  type MangolpuriStockPart7SyncedReelProps,
+} from "./MangolpuriStockPart7SyncedReel";
+import {
+  EmiVsDiscountViralReelV2,
+  type EmiVsDiscountViralReelV2Props,
+} from "./EmiVsDiscountViralReelV2";
+import {
+  EmiVsDiscountZeroFreezeV3,
+  type EmiVsDiscountZeroFreezeV3Props,
+} from "./EmiVsDiscountZeroFreezeV3";
 import { DEFAULT_TIMELINE } from "./data/timeline";
 import { STORY_DURATION } from "./story/storyData";
 import { SHORT_STORY_DURATION } from "./story/storyShortData";
@@ -85,6 +97,9 @@ import { FAMILY_PART4_DURATION } from "./familyPart4Reel/familyPart4Data";
 import { DISCOUNT_PART5_DURATION } from "./discountPart5Reel/discountPart5Data";
 import { DISCOUNT_PART5_V2_DURATION } from "./discountPart5Reel/discountPart5V2Data";
 import { PART6_DURATION } from "./saamneWalaPart6/part6Data";
+import { PART7_DURATION } from "./mangolpuriPart7/part7Data";
+import { EMI_V2_DURATION } from "./emiVsDiscountV2/emiV2Data";
+import { EMI_V3_DURATION } from "./emiVsDiscountV3/emiV3Data";
 import {
   AUDIO_SKIT_DURATION,
 } from "./skit/skitData";
@@ -461,6 +476,66 @@ const calculatePart6PureMetadata: CalculateMetadataFunction<
   }
 };
 
+const calculatePart7Metadata: CalculateMetadataFunction<
+  MangolpuriStockPart7SyncedReelProps
+> = async ({ props, abortSignal }) => {
+  const audioPath = props.audioFile || "audio/mangolpuri-stock-part7-viral.mp3";
+
+  try {
+    const durationInSeconds = await getAudioDurationInSeconds(
+      staticFile(audioPath),
+      abortSignal,
+    );
+    return {
+      durationInFrames: Math.max(1, Math.ceil(durationInSeconds * FPS)),
+    };
+  } catch {
+    return {
+      durationInFrames: PART7_DURATION,
+    };
+  }
+};
+
+const calculateEmiV2Metadata: CalculateMetadataFunction<
+  EmiVsDiscountViralReelV2Props
+> = async ({ props, abortSignal }) => {
+  const audioPath = props.audioFile || "audio/emi-vs-discount-viral-v2.mp3";
+
+  try {
+    const durationInSeconds = await getAudioDurationInSeconds(
+      staticFile(audioPath),
+      abortSignal,
+    );
+    return {
+      durationInFrames: Math.max(1, Math.ceil(durationInSeconds * FPS)),
+    };
+  } catch {
+    return {
+      durationInFrames: EMI_V2_DURATION,
+    };
+  }
+};
+
+const calculateEmiV3Metadata: CalculateMetadataFunction<
+  EmiVsDiscountZeroFreezeV3Props
+> = async ({ props, abortSignal }) => {
+  const audioPath = props.audioFile || "audio/emi-vs-discount-viral-v2.mp3";
+
+  try {
+    const durationInSeconds = await getAudioDurationInSeconds(
+      staticFile(audioPath),
+      abortSignal,
+    );
+    return {
+      durationInFrames: Math.max(1, Math.ceil(durationInSeconds * FPS)),
+    };
+  } catch {
+    return {
+      durationInFrames: EMI_V3_DURATION,
+    };
+  }
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -666,6 +741,42 @@ export const RemotionRoot: React.FC = () => {
         calculateMetadata={calculatePart6PureMetadata}
         defaultProps={{
           audioFile: "audio/saamne-wala-part6-viral.mp3",
+        }}
+      />
+      <Composition
+        id="MangolpuriStockPart7SyncedReel"
+        component={MangolpuriStockPart7SyncedReel}
+        durationInFrames={PART7_DURATION}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        calculateMetadata={calculatePart7Metadata}
+        defaultProps={{
+          audioFile: "audio/mangolpuri-stock-part7-viral.mp3",
+        }}
+      />
+      <Composition
+        id="EmiVsDiscountViralReelV2"
+        component={EmiVsDiscountViralReelV2}
+        durationInFrames={EMI_V2_DURATION}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        calculateMetadata={calculateEmiV2Metadata}
+        defaultProps={{
+          audioFile: "audio/emi-vs-discount-viral-v2.mp3",
+        }}
+      />
+      <Composition
+        id="EmiVsDiscountZeroFreezeV3"
+        component={EmiVsDiscountZeroFreezeV3}
+        durationInFrames={EMI_V3_DURATION}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        calculateMetadata={calculateEmiV3Metadata}
+        defaultProps={{
+          audioFile: "audio/emi-vs-discount-viral-v2.mp3",
         }}
       />
     </>
